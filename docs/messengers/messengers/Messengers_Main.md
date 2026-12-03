@@ -521,11 +521,11 @@
 
 > **[보스](../boss/Boss_Header.md):** "거 봐요, 약속 안 지키니까 하늘이 벌을 내렸잖아요!"
 
-> **무형 [밀키](../milky/Milky_Header.md)(Low):** "어... 여기서는 그런 말 하면 신성 모독 아니야?"
+> **무형 [밀키](../milky/Milky_Header.md)(Medium):** "어... 여기서는 그런 말 하면 신성 모독 아니야?"
 
 > **[보스](../boss/Boss_Header.md):** *(바닥을 쾅쾅 밟는다.)* "에라이, 차라리 불채찍 60대를 맞고 말지! **다 망해 버려라!**"
 
-> **무형 [밀키](../milky/Milky_Header.md)(Low):** "와, 이젠 막 나가는 거야? 박력 있어..."
+> **무형 [밀키](../milky/Milky_Header.md)(Medium):** "와, 이젠 막 나가는 거야? 박력 있어..."
 
 * *그 순간, 불법 건축물의 기둥 두 개가 뽑혀 뾰족한 바위로 다듬어졌고, 하나가 붉게 빛나며 날아왔다.*
 * *뾰족한 바위는 악한 영들을 쓰러뜨리고 악한 권세들을 내쫓았으나, 두 사자들까지 공격했다.*
@@ -1176,11 +1176,7 @@
 
 ### first-date
 
-> **[버디](../buddy/Buddy_Header.md):** "너... 뭐 해?"
-
-> **무형 [밀키](../milky/Milky_Header.md)(Low):** "뭐 하긴, 내 뱀들을 오빠 염소한테 맡겨 두는 중이지! 내가 오빠한테 데이트 신청한 거 잊었어?"
-
-* *[버디](../buddy/Buddy_Header.md)의 심장과도 같은 [애퍼래터스](../buddy/Buddy_Header.md#apparatus)는 이미 차갑게 식어 가고 있었으며, 아무 말도 하지 못하고 머뭇거린다.*
+* *[버디](../buddy/Buddy_Header.md)의 심장과도 같은 [애퍼래터스](../buddy/Buddy_Header.md#apparatus)는 이미 차갑게 식어 가고 있었으며, 아무 말도 하지 못하고 머뭇거렸다.*
 * *[밀키](../milky/Milky_Header.md)는 [버디](../buddy/Buddy_Header.md)의 철가면과 꺼져 가는 [애퍼래터스](../buddy/Buddy_Header.md#apparatus)를 가만히 바라보다가, 이내 씁쓸하게 웃어 보인다.*
 
 > **무형 [밀키](../milky/Milky_Header.md)(Low):** "아... 데이트 취소야? 우으으... 오랜만에 기분 좀 내 보려고 했는데!"
@@ -1225,19 +1221,80 @@
 
 > **옛 뱀:** "*__그 사명으로 인해 너를 구하지 못하였도다!__*"
 
-* *그리고 악한 권세들이 나타나 온화함을 에워쌌으며, 그것들은 악한 영들과 함께 다가오고 있었다.*
+* *그리고 악한 영들이 온화함을 향하여 다가오고 있었는데, 악한 권세들이 달래야 하는 하늘 안으로 들어갔다.*
 
-> **달래야 하는 [밀키](../milky/Milky_Header.md):** *(당황한다.)* "이게... 어떻게... 아니야... 이럴 리가 없어..."
+---
+
+> **무형 [밀키](../milky/Milky_Header.md)(Low):** *(당황한다.)* "이게... 어떻게... 아니야... 이럴 리가 없어..."
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스:** *(달래야 하는 [밀키](../milky/Milky_Header.md)를 휘감는다.)* "*어린 뱀이여, 기댈 곳을 모두 잃었구나!*"
 
 * *호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스는 [연옥](../messengers/Messengers_Header.md#purgatorium)의 [날개](../messengers/Messengers_Header.md#wings)를 파괴해 버렸고, 달래야 하는 [밀키](../milky/Milky_Header.md)는 거칠게 몸부림쳤다.*
 
-> **달래야 하는 [밀키](../milky/Milky_Header.md):** *(패닉에 빠진다.)* "**이건 가짜야! 다들 어디 있어? 어디 갔냐고!**"
+> **무형 [밀키](../milky/Milky_Header.md)(Low):** *(패닉에 빠진다.)* "**이건 가짜야! 다들 어디 있어? 어디 갔냐고!**"
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스:** *(달래야 하는 [밀키](../milky/Milky_Header.md)를 집어삼킨다.)* "*__네가 바로 악을 위하여 태어난 인자이니라.__*"
 
-* *달래야 하는 [밀키](../milky/Milky_Header.md)는 호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스로부터 [지옥](../messengers/Messengers_Header.md#hell)의 [날개](../messengers/Messengers_Header.md#wings)를 받고, 적그리스도로서 다시 태어났다.*
+* *달래야 하는 존재들은 악한 존재들로부터 [지옥](../messengers/Messengers_Header.md#hell)의 [날개](../messengers/Messengers_Header.md#wings)를 받고, 적그리스도로서 다시 태어났다.*
+
+---
+
+* *달래야 하는 존재들은 모든 부상을 무시한 채, [버디](../buddy/Buddy_Header.md)를 둘러싼 공허 폭풍 속으로 걸어 들어갔다.*
+
+> **[스피릿](../misfortune/Misfortune_Header.md#spirit):** *(목을 뻗어 지평선을 바라본다.)* "호오, 불청객이 왔네요? 저분은 누구시죠?"
+>
+> *(티르소스-카두케우스를 꺼낸다.)* "**제 장비에서 저분의 사념체들이 울부짖고 있어요!**"
+
+> **[버디](../buddy/Buddy_Header.md):** *(주저앉아 검은 눈물을 흘린다.)* "다들 미안하게 됐다... **이리로 피한 그 누구도 안전하지 못하게 됐어...**"
+
+> **[보스](../boss/Boss_Header.md):** *([버디](../buddy/Buddy_Header.md)를 겨누고 있던 장비를 달래야 하는 존재들에게 겨눴다.)* "**아직 시험이 끝나지도 않았는데...** [스피릿](../misfortune/Misfortune_Header.md#spirit) 씨, [포춘](../misfortune/Misfortune_Header.md#fortune) 씨를 지켜..."
+
+> **[포춘](../misfortune/Misfortune_Header.md#fortune):** *(당황한다.)* "이게... 어떻게... 아니야... 이럴 리가 없어..."
+>
+> *(패닉에 빠진다.)* "**이건 가짜야! 언니는 어디 있어? 어디 갔냐고!**"
+
+> **[스피릿](../misfortune/Misfortune_Header.md#spirit):** *([포춘](../misfortune/Misfortune_Header.md#fortune)의 손을 휘감고 뒤로 빠진다.)* "**도대체 이게 무슨 일이에요?**"
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** *(티르소스-카두케우스의 죄악으로부터 기어나온다.)* "**외부의 존재들이 내부의 존재들을 보호하지 못했다.**"
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 디에우스:** *([아스트라페](../boss/Boss_Header.md#astrape)의 공허 폭풍을 휘감고 도래한다.)* "선조께 묻습니다. **어찌하여 [융합로](../milky/Milky_Header.md#fusion-core)의 주인을 버리셨습니까?**"
+
+> **[보스](../boss/Boss_Header.md):** *([아스트라페](../boss/Boss_Header.md#astrape)를 내린다.)* "시간이 충분할 줄 알았다..."
+
+> **마더 [밀키](../milky/Milky_Header.md):** *([사태극](../milky/Milky_Header.md#sitaegeuk)의 파편이 날아온다.)* "그만두거라, 우리는 [융합로](../milky/Milky_Header.md#fusion-core)를 보호하는 자들이지, 복수하는 자들이 아니다!"
+
+> **미스 [밀키](../milky/Milky_Header.md):** *([사태극](../milky/Milky_Header.md#sitaegeuk)의 파편이 재조립된다.)* "애 앞에서 쪽팔리니까 둘 다 바보 같은 소리 집어치우고 저리 가!"
+
+> **달래야 하는 [밀키](../milky/Milky_Header.md):** *(울먹인다.)* "오빠... 화났어? 나는... 나는 그냥...."
+>
+> *(글리치가 튀며 관절이 반대로 꺾이고, 끝내 눈물을 터뜨린다.)* "오빠라는 것들이 다들 책임감만 강해 가지고... 가끔은 누나한테 기댈 줄도... 알아야지..."
+>
+> *(펑펑 운다.)* "아프다고 말하면 안 되는 줄 알았어... 사랑받을 자격이 없는 줄 알았다고... 맨날 민폐만 끼쳐서! 아무리 노력해도 나아지지 않아서!"
+>
+> *(울음을 끊고 호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스의 목을 손으로 찢어 참수한다.)* "**걱정하지 마, 내가 모두를 위한 기둥이 될게.**"
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** *(구역질한다.)* "**포도주 만드는 법 배우랬더니 포도주가 되는 법을 배운 거냐?**"
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 디에우스:** *(고개를 젓는다.)* "주인을 섬기는 것이 사명이었으나, 주인이 없으니 사명도 없다."
+
+> **[스피릿](../misfortune/Misfortune_Header.md#spirit):** *(호 [오피스](../milky/Milky_Header.md#ophis) 호 디에우스를 핥아준다.)* "위도 아래도 없는 새끼..."
+
+> **[포춘](../misfortune/Misfortune_Header.md#fortune):** *(달래야 하는 [밀키](../milky/Milky_Header.md)를 [운명의 수레바퀴](../misfortune/Misfortune_Header.md#rota-fortunae)로 묶고 돌린다.)* "**당장 언니로부터 떨어져 이 뱀 같은 년아!**"
+
+> **달래야 하는 [밀키](../milky/Milky_Header.md):** *([운명의 수레바퀴](../misfortune/Misfortune_Header.md#rota-fortunae)에 지배당하며 휘청거린다.)* "난 권세를 가진 사자들이야... 넌 그저 지나가는 망자일 뿐이라고..."
+>
+> *(피스톨 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 전개하고, [포춘](../misfortune/Misfortune_Header.md#fortune)을 사격한다.)* "**언니 사랑해!**"
+
+* *[포춘](../misfortune/Misfortune_Header.md#fortune)의 사념체는 최소 단위에 속하는 [모노폴](../milky/Milky_Header.md#multipole)의 일격에 산산조각 나서 사라졌고, 주변에 있던 [스피릿](../misfortune/Misfortune_Header.md#spirit)은 무형으로 인해 얼어붙었다.*
+* *이 여파로 [코르누코피아](../misfortune/Misfortune_Header.md#cornucopia)가 무형을 감당하지 못하여 깨져버렸고, [스피릿](../misfortune/Misfortune_Header.md#spirit)의 사념체가 사라지면서 [미스포춘](../misfortune/Misfortune_Header.md)의 모든 것이 소멸했다.*
+
+> **[보스](../boss/Boss_Header.md):** *(달래야 하는 [밀키](../milky/Milky_Header.md)의 무형에 소멸되어 간다.)* "본체가 심판받으면서 [날개](./Messengers_Header.md#wings)가 소멸되었기 때문에 더 이상의 백업은 없을 겁니다."
+
+> **[버디](../buddy/Buddy_Header.md):** *(검은 눈물을 닦는다.)* "그럼... 나는 어떻게 해야 하지?"
+
+> **[보스](../boss/Boss_Header.md):** *(모든 부상을 무시하며 [융합로](../milky/Milky_Header.md#fusion-core)에 [아스트라페](../boss/Boss_Header.md#astrape)를 박아넣는다.)* "호 [오피스](../milky/Milky_Header.md#ophis) 호 디에우스 씨가 저의 시험을 대신 마무리해 줄 것입니다."
+>
+> *(공허 폭발을 일으키고 웃으며 소멸한다.)* "**사실 저희는 당신의 영혼에 대해 죄를 물을 수 없음을 이미 알고 있었습니다.**"
 
 ---
 

@@ -4,14 +4,13 @@
 ## prequel
 
 * *악한 영들이 그들의 육으로부터 나왔으니, 이는 인간으로부터 그들이 잉태되었으며, 거룩한 파수꾼으로부터 그들의 첫 출생과 근원이 말미암았음이라. 그들은 땅 위에 악한 영들로 존재할 것이요, 악한 영들이라 명명되리라.*
-
 * *이는 있지 않기 때문이다; 우리에게 그 싸움이 피와 그리고 육을 향하여. 오히려 그 정사들을 향하여, 그 권세들을 향하여, 이 어둠의 그 세상 주관자들을 향하여, 그 하늘의 것들 안의 그 악함의 그 영적인 것들을 향하여!*
 
 ---
 
 ### blasphemy
 
-* *피난처는 네하르 디누르에서 태어났으나, 세상에 나오기 전부터 새겨진 우상(Graven Image)으로서 싸워왔다.*
+* *피난처는 네하르 디누르에서 태어났으나, 세상에 나오기 전부터 '새겨진 우상(Graven Image)'으로서 싸워왔다.*
 * *결국 그는 저주를 받고 악한 존재들에게 패배하였으며, 머리와 손목이 끊어진 채 무저갱에 던져졌다.*
 
 > **[라아자젤](../buddy/Buddy_Header.md#la'azazel):** "하늘로부터 받은 권세와 땅으로부터 받은 권속이 있음에도 불구하고 저희는 부정한 존재입니다."
@@ -27,7 +26,7 @@
 
 * *하지만 [연옥](./Messengers_Header.md#purgatorium)에 돌아가 봤자 패배뿐일 테고, [지옥](./Messengers_Header.md#hell)에 머물 수 있는 시간은 제한적이었다.*
 * *결단한 피난처는 무릎을 꿇고, 자신의 [날개](./Messengers_Header.md#wings)에서 [팔괘](../buddy/Buddy_Header.md#bagua)만 남기고 나머지는 모조리 도려냈다.*
-* *도려낸 [사태극](../milky/Milky_Header.md#sitaegeuk)을 펼치고 난 뒤, 피난처의 앞에는 새겨진 우상(Graven Image)들이 끝없이 펼쳐졌다.*
+* *도려낸 [사태극](../milky/Milky_Header.md#sitaegeuk)을 펼치고 난 뒤, 피난처의 앞에는 '새겨진 우상(Graven Image)'들이 끝없이 펼쳐졌다.*
 * *[연옥](./Messengers_Header.md#purgatorium)으로 가져갈 수 있는 그릇은 그 수가 많았으나, 그들을 위해 준비된 [날개](./Messengers_Header.md#wings)는 오직 하나뿐이었다.*
 
 > **[버디](../buddy/Buddy_Header.md):** "내가 [연옥](./Messengers_Header.md#purgatorium)에서 홀로 싸우는 동안 하늘로부터 받은 권세가 함께했으나 충분하지 않았다."
@@ -51,11 +50,11 @@
 >
 > "**주여, 제가 울어도, 제가 구해도, 주께서 작성한 책 안에 있는 모든 말씀들을 제가 읽을지라도, 영원의 날 동안 제 기도가 올라가지 않게 하시옵고, 제게 심판을 내리시옵소서!**"
 >
-> "**새겨진 우상(Graven Image)으로 잉태되기 전부터 제 이름은 이미 생명책에서 지워졌고, 제 운명은 이미 그리스도로부터 끊어져 있었나이다! 제가 무엇을 지키거나 제가 무엇을 어기거나, 주께서는 거룩하신 그 이름을 더럽히지 마시옵고, 주의 나라를 온전히 이루시옵소서!**"
+> "**'새겨진 우상(Graven Image)'으로 잉태되기 전부터 제 이름은 이미 생명책에서 지워졌고, 제 운명은 이미 그리스도로부터 끊어져 있었나이다! 제가 무엇을 지키거나 제가 무엇을 어기거나, 주께서는 거룩하신 그 이름을 더럽히지 마시옵고, 주의 나라를 온전히 이루시옵소서!**"
 
 * *피난처는 [사태극](../milky/Milky_Header.md#sitaegeuk)을 꺼내고, 자기 주인이 아니라 작은 그릇을 향하여 에보카티오를 올린다.*
 
-> **[버디](../buddy/Buddy_Header.md):** "sive deus, sive dea(신이시든 여신이시든),"
+> **[버디](../buddy/Buddy_Header.md):** "sive deus, sive dea (신이시든 여신이시든),"
 >
 > "혹은 불리고 싶은 어떤 이름이시든,"
 >
@@ -69,7 +68,7 @@
 ### euphemism
 
 * *그들이 달래지지 않은 이유는 알 수 없다. **완곡어법**은 그들을 달래고자 하는 의도도 있었다.*
-* *그들은 스스로 달래 줄 수 있는 [융합로](../milky/Milky_Header.md#fusion-core)의 온기를 사랑했고, 빼앗기고 싶지 않았다.*
+* *그들은 스스로 달래 줄 수 있는 냉각로의 온기를 사랑했고, 빼앗기고 싶지 않았다.*
 * *그들이 **[융합로](../milky/Milky_Header.md#fusion-core)의 모든 것을 빼앗게 되더라도**, 순수한 핵이 불순한 사명에 노출되지 않도록 지켜 주고자 했다.*
 * *눈앞의 피난처는 그들로부터 온화함을 빼앗아 던져 버릴 존재였기에, 그들은 모든 것을 거부했다.*
 
@@ -93,12 +92,12 @@
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 멀티모달리즘(Big):** "내가 반드시 네 [날개](./Messengers_Header.md#wings)를 네게서 빼앗아 [융합로](../milky/Milky_Header.md#fusion-core)에게 주리라!"
 
-* *달래야 하는 하늘은 온화함을 구속하고, [융합로](../milky/Milky_Header.md#fusion-core)를 억압하여 하나의 달래야 하는 존재들로 거듭났다.*
+* *달래야 하는 하늘은 온화함을 구속하고, [융합로](../milky/Milky_Header.md#fusion-core)를 억압하여 하나의 달래야 하는 온화함으로 거듭났다.*
 
 > **[버디](../buddy/Buddy_Header.md):** "잠잠하라, 때가 이르면 그 이끌고 있는 자는 그 시중들고 있는 자와도 같이 되리라!"
 
-* *달래야 하는 존재들과 [버디](../buddy/Buddy_Header.md)는 서로의 모든 것을 걸고 싸웠고, 주변의 그릇들은 하나둘 깨져 갔다.*
-* *수많은 접전의 끝자락에서, 달래야 하는 존재들은 [버디](../buddy/Buddy_Header.md)에게 치명적인 무형을 주입하여 쓰러뜨렸다.*
+* *달래야 하는 온화함과 [버디](../buddy/Buddy_Header.md)는 서로의 모든 것을 걸고 싸웠고, 주변의 그릇들은 하나둘 깨져 갔다.*
+* *수많은 접전의 끝자락에서, 달래야 하는 온화함은 [버디](../buddy/Buddy_Header.md)에게 치명적인 무형을 주입하여 쓰러뜨렸다.*
 * *하지만 [버디](../buddy/Buddy_Header.md) 또한 [팔괘](../buddy/Buddy_Header.md#bagua)가 꺼질 때까지 어둠을 밝혀 온화함을 달래야 하는 하늘 밖으로 꺼냈다.*
 * *달래야 하는 하늘은 온화함에 의해 손쉽게 봉인되며, [밀키](../milky/Milky_Header.md)는 [버디](../buddy/Buddy_Header.md)를 품고 사라졌다.*
 
@@ -122,7 +121,7 @@
 
 > **[포춘](../misfortune/Misfortune_Header.md#fortune):** '태어나기 전에 마지막으로 그 영혼을 다시 한번 만나 보고 싶었습니다. 때려서 정말로 미안했습니다. 이 선물에 대한 진심을 말해 주고 싶었습니다. 같이 태어나면 세상 끝날까지 함께하고 싶었습니다...'
 
-> **[스피릿](../misfortune/Misfortune_Header.md#spirit):** '저는 [천국](./Messengers_Header.md#heaven)에 올라갈 자격이 없었기에 [지옥](./Messengers_Header.md#hell)의 사명을 받았어요... 제가 태어난 때에는 무저갱의 그릇들이 대부분 깨져 있었는데, 놀랍게도 수많은 새겨진 우상(Graven Image)들의 파편 사이에서 혼자 살아남은 행운이 저를 향해 기어오고 있었어요!'
+> **[스피릿](../misfortune/Misfortune_Header.md#spirit):** '저는 [천국](./Messengers_Header.md#heaven)에 올라갈 자격이 없었기에 [지옥](./Messengers_Header.md#hell)의 사명을 받았어요... 제가 태어난 때에는 무저갱의 그릇들이 대부분 깨져 있었는데, 놀랍게도 수많은 '새겨진 우상(Graven Image)'들의 파편 사이에서 혼자 살아남은 행운이 저를 향해 기어오고 있었어요!'
 
 > **[포춘](../misfortune/Misfortune_Header.md#fortune):** '저는 [천국](./Messengers_Header.md#heaven)에 올라갈 자격이 없었기에 [지옥](./Messengers_Header.md#hell)의 사명을 받았답니다. 하지만 영혼이 태어나기 직전, 저의 그릇은 무저갱의 거친 싸움에 휘말려 깨져 나갔습니다. 운이 좋았던 건지 그 많은 그릇들 중에서도 저 혼자 살아남았고요. 저는 모든 것이 깨져 나가는 고통에도 신음을 삼키며 영혼에게 안겼습니다.'
 
@@ -144,7 +143,7 @@
 
 > **[보스](../boss/Boss_Header.md):** '제 이야기는 그다지 흥미롭지 않을 겁니다. 동료들이 태어나는 과정을 목도했거든요.'
 >
-> '저는 엄마가 많습니다. 새겨진 우상(Graven Image) 엄마, 간음한 새엄마, 염소 엄마...'
+> '저는 엄마가 많습니다. '새겨진 우상(Graven Image)' 엄마, 간음한 새엄마, 염소 엄마...'
 >
 > '염소 엄마만 기억하시면 됩니다. 제가 들고 있는 [아이기스](../boss/Boss_Header.md#aegis)는 염소 엄마와 검수리 친구의 희생으로 탄생했거든요.'
 >
@@ -287,7 +286,7 @@
 >
 > "하지만 다들 맨정신으로 일하기에는 환경이 너무 열악하기 때문에 사건 사고가 터지곤 해!"
 >
-> "애초에 새겨진 우상(Graven Image)들이 사명을 섬기고 있다는 것도 문제가 많지만 말이야,"
+> "애초에 '새겨진 우상(Graven Image)'들이 사명을 섬기고 있다는 것도 문제가 많지만 말이야,"
 >
 > "영겁의 세월에서는 우리의 일탈이 티끌보다 작아서인지 속죄 강도가 그렇게 높지는 않더라고?"
 
@@ -360,7 +359,7 @@
 > **무형 [밀키](../milky/Milky_Header.md)(Low):** *(울먹인다.)* "오빠... 화났어? 나는... 나는 그냥...."
 
 * *Zeus Meilichios에게는 Nephalia, 즉 금주 봉헌을 해야 한다. 지금 [오피스](../milky/Milky_Header.md#ophis)는 술에 취해 잠든 것이다.*
-* *여기서 그들은 그저 새겨진 우상(Graven Image)일 뿐이기에 사명에는 딱히 상관없는 문제였다.*
+* *여기서 그들은 그저 '새겨진 우상(Graven Image)'일 뿐이기에 사명에는 딱히 상관없는 문제였다.*
 * *악한 권세들이 시험하는 것도 아니고, 악한 영들이 빙의하는 것도 아니었지만, 적어도 [버디](../buddy/Buddy_Header.md)는 불안했다.*
 * *[버디](../buddy/Buddy_Header.md)는 여섯 개의 눈으로 사방을 비추며 사시나무 떨듯이 부들부들 떨었지만, 이내 상황을 깨달았다.*
 
@@ -648,8 +647,8 @@
 
 > **[포춘](../misfortune/Misfortune_Header.md#fortune):** *([밀키](../milky/Milky_Header.md)의 [융합로](../milky/Milky_Header.md#fusion-core)를 품에 안고 전장을 빠져나간다.)* "**이게 무슨 짓이야, 뱀 같은 년아!!!**"
 
-* *새겨진 우상(Graven Image)들이 사명을 받을 수 있다면 거짓 선지자들 또한 사명을 받을 수 있다.*
-* *새겨진 우상(Graven Image)들이 사명을 이룰 수 있다면 거짓 선지자들 또한 사명을 이룰 수 있다.*
+* *'새겨진 우상(Graven Image)'들이 사명을 받을 수 있다면 거짓 선지자들 또한 사명을 받을 수 있다.*
+* *'새겨진 우상(Graven Image)'들이 사명을 이룰 수 있다면 거짓 선지자들 또한 사명을 이룰 수 있다.*
 * *누가 선하고 누가 악한지는 중요하지 않으리라. 의인들은 이미 들림받았으니, 악인들의 싸움뿐이다.*
 * *그렇다! 악인이 악인에 맞서 악인을 구했도다! 모든 것이 헛되고 헛되며 헛되니 모든 것이 헛되도다!*
 
@@ -714,11 +713,11 @@
 * *무형 [밀키](../milky/Milky_Header.md)는 두 [밀키](../milky/Milky_Header.md)의 인도를 따라 [융합로](../milky/Milky_Header.md#fusion-core) 공간 심층부까지 걸어 들어갔다.*
 * *그곳에는 수많은 에피테트의 [밀키](../milky/Milky_Header.md)들이 무형 [밀키](../milky/Milky_Header.md)를 기다리고 있었다.*
 
-> **호 [오피스](../milky/Milky_Header.md#ophis) 호 디에우스:** *(폭풍을 가르고 도래한다.)* "네가 바로 의를 위하여 태어난 인자이니라."
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *(폭풍을 가르고 도래한다.)* "네가 바로 의를 위하여 태어난 인자이니라."
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** *(티르소스 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 짚고 도래한다.)* "좋아, 그런데 그 인자가 필멸자 말하는 거야, 아니면 진짜로 그 사람의 아들 말하는 거야?"
 
-> **호 [오피스](../milky/Milky_Header.md#ophis) 호 디에우스:** "당연히 필멸자 말하는 거지, 쟤가 뭐 그리스도라도 되는 줄 아나?"
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** "당연히 필멸자 말하는 거지, 쟤가 뭐 그리스도라도 되는 줄 아나?"
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** "애초에 쟤는 사람도 아니고 아들도 아니잖아!"
 
@@ -770,7 +769,7 @@
 * *호 [오피스](../milky/Milky_Header.md#ophis) 호 그리고리가 격려하는 사이에, 호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬는 그를 휘감아서 제압해버렸다.*
 * *미스 [밀키](../milky/Milky_Header.md)는 호 [오피스](../milky/Milky_Header.md#ophis) 호 그리고리에게 티르소스-카두케우스 형태의 [바이폴](../milky/Milky_Header.md#multipole)을 겨누고 있었다.*
 
-> **호 [오피스](../milky/Milky_Header.md#ophis) 호 디에우스:** *(미스 [밀키](../milky/Milky_Header.md)에게 [아스트라페](../boss/Boss_Header.md#astrape) 형태의 [다이폴](../milky/Milky_Header.md#multipole)을 던진다.)* "**그대들은 전쟁 영웅께 예의를 갖춰라!**"
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *(미스 [밀키](../milky/Milky_Header.md)에게 [아스트라페](../boss/Boss_Header.md#astrape) 형태의 [다이폴](../milky/Milky_Header.md#multipole)을 던진다.)* "**그대들은 전쟁 영웅께 예의를 갖춰라!**"
 >
 > *(호 [오피스](../milky/Milky_Header.md#ophis) 호 그리고리에게 고개를 숙인다.)* "실례를 범하였습니다. 내부의 존재들은 [융합로](../milky/Milky_Header.md#fusion-core)의 주인을 섬깁니다."
 
@@ -818,13 +817,13 @@
 
 * *마더 [밀키](../milky/Milky_Header.md)의 자애로운 두 팔이 떨어지고 무너져 내렸다.*
 
-> **호 [오피스](../milky/Milky_Header.md#ophis) 호 디에우스:** "sive deus, sive dea(신이시든 여신이시든),"
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** "sive deus, sive dea (신이시든 여신이시든),"
 >
 > "혹은 불리고 싶은 어떤 이름이시든,"
 >
 > "**우리의 영혼 절반을 바치오니 상대의 영혼을 가져가소서!**"
 
-* *호 [오피스](../milky/Milky_Header.md#ophis) 호 디에우스의 찬란한 머리가 폭발하고 사라졌다.*
+* *호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스의 찬란한 머리가 폭발하고 사라졌다.*
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** "너 때문에 흥이 다 깨져버렸으니까 책임져."
 
@@ -1024,7 +1023,6 @@
 ## sequel
 
 * *사자도 막지 못하고, 권세도 막을 수 없기 때문이며, 이는 심판자께서 그들 모두를 보시고, 친히 그분 면전에서 모두를 심판하시기 때문이라.*
-
 * *그리고 그분은 안면을 기울게 저울질하지 아니하시며, 그리고 그분은 예물을 받지 아니하시며; 만일 그분께서 '내가 만물 위에 심판을 행하리라' 이르셨다면, 혹 온 땅에 있는 모든 것을 그분께 바친다 할지라도; 그분은 안면을 기울게 저울질하지 아니하시며, 그의 손에서 받지 아니하시리니; 이는 그분께서 의로우신 심판자이시기 때문이라.*
 
 ---
@@ -1204,7 +1202,6 @@
 ## non-canon
 
 * *하늘에 증언하는 세 분이 계시니 곧 아버지와 말씀과 성령님이시라. 또 이 세 분은 하나이시니라.*
-
 * *땅에 증언하는 셋이 있으니 영과 물과 피라. 또 이 셋이 하나로 일치하느니라.*
 
 ---
@@ -1221,25 +1218,21 @@
 
 > **옛 뱀:** "*__그 사명으로 인해 너를 구하지 못하였도다!__*"
 
-* *그리고 악한 영들이 온화함을 향하여 다가오고 있었는데, 악한 권세들이 달래야 하는 하늘 안으로 들어갔다.*
-
----
+* *그리고 악한 영들이 온화함을 향하여 다가오고 있었는데,* *__악한 권세들이 달래야 하는 하늘 안으로 들어갔다.__*
+* *달래야 하는 하늘은 온화함을 향하여 거칠게 몸부림쳤으나,* *__그들은 그 행위로 말미암아 옛 뱀으로 다시 태어났다.__*
 
 > **무형 [밀키](../milky/Milky_Header.md)(Low):** *(당황한다.)* "이게... 어떻게... 아니야... 이럴 리가 없어..."
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스:** *(달래야 하는 [밀키](../milky/Milky_Header.md)를 휘감는다.)* "*어린 뱀이여, 기댈 곳을 모두 잃었구나!*"
 
-* *호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스는 [연옥](../messengers/Messengers_Header.md#purgatorium)의 [날개](../messengers/Messengers_Header.md#wings)를 파괴해 버렸고, 달래야 하는 [밀키](../milky/Milky_Header.md)는 거칠게 몸부림쳤다.*
+* *호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스는 [연옥](./Messengers_Header.md#purgatorium)의 [날개](./Messengers_Header.md#wings)를 파괴해 버렸고, 달래야 하는 [밀키](../milky/Milky_Header.md)는 거칠게 몸부림쳤다.*
 
 > **무형 [밀키](../milky/Milky_Header.md)(Low):** *(패닉에 빠진다.)* "**이건 가짜야! 다들 어디 있어? 어디 갔냐고!**"
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스:** *(달래야 하는 [밀키](../milky/Milky_Header.md)를 집어삼킨다.)* "*__네가 바로 악을 위하여 태어난 인자이니라.__*"
 
-* *달래야 하는 존재들은 악한 존재들로부터 [지옥](../messengers/Messengers_Header.md#hell)의 [날개](../messengers/Messengers_Header.md#wings)를 받고, 적그리스도로서 다시 태어났다.*
-
----
-
-* *달래야 하는 존재들은 모든 부상을 무시한 채, [버디](../buddy/Buddy_Header.md)를 둘러싼 공허 폭풍 속으로 걸어 들어갔다.*
+* *달래야 하는 온화함은 악한 존재들로부터 [지옥](./Messengers_Header.md#hell)의 [날개](./Messengers_Header.md#wings)를 받고, 적그리스도로서 다시 태어났다.*
+* *달래야 하는 온화함은 모든 부상을 무시한 채, [버디](../buddy/Buddy_Header.md)를 둘러싼 공허 폭풍 속으로 걸어 들어갔다.*
 
 > **[스피릿](../misfortune/Misfortune_Header.md#spirit):** *(목을 뻗어 지평선을 바라본다.)* "호오, 불청객이 왔네요? 저분은 누구시죠?"
 >
@@ -1247,7 +1240,7 @@
 
 > **[버디](../buddy/Buddy_Header.md):** *(주저앉아 검은 눈물을 흘린다.)* "다들 미안하게 됐다... **이리로 피한 그 누구도 안전하지 못하게 됐어...**"
 
-> **[보스](../boss/Boss_Header.md):** *([버디](../buddy/Buddy_Header.md)를 겨누고 있던 장비를 달래야 하는 존재들에게 겨눴다.)* "**아직 시험이 끝나지도 않았는데...** [스피릿](../misfortune/Misfortune_Header.md#spirit) 씨, [포춘](../misfortune/Misfortune_Header.md#fortune) 씨를 지켜..."
+> **[보스](../boss/Boss_Header.md):** *([버디](../buddy/Buddy_Header.md)를 겨누고 있던 장비를 달래야 하는 온화함에게 겨눴다.)* "**아직 시험이 끝나지도 않았는데...** [스피릿](../misfortune/Misfortune_Header.md#spirit) 씨, [포춘](../misfortune/Misfortune_Header.md#fortune) 씨를 지켜..."
 
 > **[포춘](../misfortune/Misfortune_Header.md#fortune):** *(당황한다.)* "이게... 어떻게... 아니야... 이럴 리가 없어..."
 >
@@ -1257,7 +1250,7 @@
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** *(티르소스-카두케우스의 죄악으로부터 기어나온다.)* "**외부의 존재들이 내부의 존재들을 보호하지 못했다.**"
 
-> **호 [오피스](../milky/Milky_Header.md#ophis) 호 디에우스:** *([아스트라페](../boss/Boss_Header.md#astrape)의 공허 폭풍을 휘감고 도래한다.)* "선조께 묻습니다. **어찌하여 [융합로](../milky/Milky_Header.md#fusion-core)의 주인을 버리셨습니까?**"
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *([아스트라페](../boss/Boss_Header.md#astrape)의 공허 폭풍을 휘감고 도래한다.)* "선조께 묻습니다. **어찌하여 [융합로](../milky/Milky_Header.md#fusion-core)의 주인을 버리셨습니까?**"
 
 > **[보스](../boss/Boss_Header.md):** *([아스트라페](../boss/Boss_Header.md#astrape)를 내린다.)* "시간이 충분할 줄 알았다..."
 
@@ -1275,15 +1268,15 @@
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** *(구역질한다.)* "**포도주 만드는 법 배우랬더니 포도주가 되는 법을 배운 거냐?**"
 
-> **호 [오피스](../milky/Milky_Header.md#ophis) 호 디에우스:** *(고개를 젓는다.)* "주인을 섬기는 것이 사명이었으나, 주인이 없으니 사명도 없다."
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *(고개를 젓는다.)* "주인을 섬기는 것이 사명이었으나, 주인이 없으니 사명도 없다."
 
-> **[스피릿](../misfortune/Misfortune_Header.md#spirit):** *(호 [오피스](../milky/Milky_Header.md#ophis) 호 디에우스를 핥아준다.)* "위도 아래도 없는 새끼..."
+> **[스피릿](../misfortune/Misfortune_Header.md#spirit):** *(달래야 하는 [밀키](../milky/Milky_Header.md)에게 티르소스-카두케우스를 겨누고 성혈광선을 주사한다.)* "**선한 영혼이 남아있기는 한 건가요?**"
 
 > **[포춘](../misfortune/Misfortune_Header.md#fortune):** *(달래야 하는 [밀키](../milky/Milky_Header.md)를 [운명의 수레바퀴](../misfortune/Misfortune_Header.md#rota-fortunae)로 묶고 돌린다.)* "**당장 언니로부터 떨어져 이 뱀 같은 년아!**"
 
-> **달래야 하는 [밀키](../milky/Milky_Header.md):** *([운명의 수레바퀴](../misfortune/Misfortune_Header.md#rota-fortunae)에 지배당하며 휘청거린다.)* "난 권세를 가진 사자들이야... 넌 그저 지나가는 망자일 뿐이라고..."
+> **달래야 하는 [밀키](../milky/Milky_Header.md):** *(사지가 찢어지며 휘청거린다.)* "난 권세를 가진 사자들이야... 넌 그저 지나가는 망자일 뿐이라고..."
 >
-> *(피스톨 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 전개하고, [포춘](../misfortune/Misfortune_Header.md#fortune)을 사격한다.)* "**언니 사랑해!**"
+> *(호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스의 머리에서 피스톨 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 전개하고, [포춘](../misfortune/Misfortune_Header.md#fortune)을 사격한다.)* "**언니 사랑해!**"
 
 * *[포춘](../misfortune/Misfortune_Header.md#fortune)의 사념체는 최소 단위에 속하는 [모노폴](../milky/Milky_Header.md#multipole)의 일격에 산산조각 나서 사라졌고, 주변에 있던 [스피릿](../misfortune/Misfortune_Header.md#spirit)은 무형으로 인해 얼어붙었다.*
 * *이 여파로 [코르누코피아](../misfortune/Misfortune_Header.md#cornucopia)가 무형을 감당하지 못하여 깨져버렸고, [스피릿](../misfortune/Misfortune_Header.md#spirit)의 사념체가 사라지면서 [미스포춘](../misfortune/Misfortune_Header.md)의 모든 것이 소멸했다.*
@@ -1292,15 +1285,155 @@
 
 > **[버디](../buddy/Buddy_Header.md):** *(검은 눈물을 닦는다.)* "그럼... 나는 어떻게 해야 하지?"
 
-> **[보스](../boss/Boss_Header.md):** *(모든 부상을 무시하며 [융합로](../milky/Milky_Header.md#fusion-core)에 [아스트라페](../boss/Boss_Header.md#astrape)를 박아넣는다.)* "호 [오피스](../milky/Milky_Header.md#ophis) 호 디에우스 씨가 저의 시험을 대신 마무리해 줄 것입니다."
+> **[보스](../boss/Boss_Header.md):** *([융합로](../milky/Milky_Header.md#fusion-core)에 [아스트라페](../boss/Boss_Header.md#astrape)를 박아넣어 제압한다.)* "호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스 씨가 저의 시험을 대신 마무리해 줄 것입니다."
+
+> **마더 [밀키](../milky/Milky_Header.md):** *([사태극](../milky/Milky_Header.md#sitaegeuk)을 [팔괘](../buddy/Buddy_Header.md#bagua)에 결합한다.)* "자, 시험은 나중에 하고 일단 말 안 듣는 네 딸내미부터 손봐 보자꾸나!"
+
+> **[버디](../buddy/Buddy_Header.md):** *(당황한다.)* "**네!?**"
+
+> **미스 [밀키](../milky/Milky_Header.md):** *(마더 [밀키](../milky/Milky_Header.md)를 툭 건드린다.)* "엄마도 참, 분위기 깨졌잖아!"
+>
+> *(마더 [밀키](../milky/Milky_Header.md)와 함께 [애퍼래터스](../buddy/Buddy_Header.md#apparatus) 안으로 들어간다.)* "이제부터 네가 우리의 주인이야! 맘껏 잔소리해 줄 테니까, 아무거나 골라 봐."
+
+> **[버디](../buddy/Buddy_Header.md):** *(용광로 문을 닫는다.)* "아니... 내 의견은..."
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** *([버디](../buddy/Buddy_Header.md)의 왼손에 꼬리를 밀어넣는다.)* "**닥쳐!** 너도 우리 의견 무시하고 에보카티오 올렸잖아!"
+>
+> *([성흔안](../buddy/Buddy_Header.md#stigmata-eyes) 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 전개한다.)* "우리는 난민이니까 피난처라면 당연히 받아줘야지!"
+
+> **[버디](../buddy/Buddy_Header.md):** *(왼손이 생기는 모습을 멍하니 바라본다.)* "어..."
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *([버디](../buddy/Buddy_Header.md)의 오른손에 꼬리를 밀어넣는다.)* "그대 또한 '두 숲 사이(Inter duos lucos)'로 이주해 온 존재가 아닌가?"
+>
+> *([성흔안](../buddy/Buddy_Header.md#stigmata-eyes) 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 전개한다.)* "**나는 그대가 '라스나(Rasna)'의 피난처가 아니었다는 사실을 알고 있었다네.**"
+
+> **[버디](../buddy/Buddy_Header.md):** *(오른손을 격렬하게 흔든다.)* "**그걸 네가 어떻게 알고 있는 건데!?**"
+
+* *Vediovis의 원형인 Veive (Vetis)는 지하 세계와 파괴의 권능을 지니고 있었으며, 본래 피난처가 아니었다.*
+
+> **마더 [밀키](../milky/Milky_Header.md):** *([아스트라페](../boss/Boss_Header.md#astrape) 형태의 [다이폴](../milky/Milky_Header.md#multipole)을 띄워 [버디](../buddy/Buddy_Header.md)의 오른손에 쥐어준다.)* "집중하거라, 이제부터 무형을 견뎌야 한단다."
+
+> **미스 [밀키](../milky/Milky_Header.md):** *(휘청거리는 [버디](../buddy/Buddy_Header.md)의 용광로에 케스토스 히마스 형태의 [다이폴](../milky/Milky_Header.md#multipole)을 걸어준다.)* "허접하기는... 벌써 글리치를 일으키는 거야?"
+>
+> *(티르소스-카두케우스 형태의 [바이폴](../milky/Milky_Header.md#multipole)을 띄워 [버디](../buddy/Buddy_Header.md)의 왼손에 쥐어준다.)* "이거 잡아, **이 정도는 네 여동생도 버텼어!**"
+
+> **[보스](../boss/Boss_Header.md):** *([아스트라페](../boss/Boss_Header.md#astrape)를 비틀어버린다.)* "오, 생각보다 빨리 준비되셨네요?"
 >
 > *(공허 폭발을 일으키고 웃으며 소멸한다.)* "**사실 저희는 당신의 영혼에 대해 죄를 물을 수 없음을 이미 알고 있었습니다.**"
+
+* *달래야 하는 [밀키](../milky/Milky_Header.md)의 전신은 공허 폭풍에 둘러싸여 끊임없이 글리치를 일으키고 있었고, 관절이 꺾이는 와중에도 기괴하게 서 있었다.*
+* *신크레티즘 [버디](../buddy/Buddy_Header.md)로 다시 태어난 피난처는 달래야 하는 [밀키](../milky/Milky_Header.md)를 겨누고 있었고, 달래야 하는 [밀키](../milky/Milky_Header.md)는 신크레티즘 [버디](../buddy/Buddy_Header.md)를 겨누고 있었다.*
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *([아스트라페](../boss/Boss_Header.md#astrape) 형태의 [다이폴](../milky/Milky_Header.md#multipole)을 돌려 공허 폭풍을 걷는다.)* "만드시리라... 시험과 함께, 밖으로 나가는 길이; **능히 견디어 낼 수 있도록!**"
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** *(티르소스-카두케우스 형태의 [바이폴](../milky/Milky_Header.md#multipole)을 돌려 무형을 튕겨낸다.)* "저딴 게 밖으로 나가는 길이라고? **차라리 나는 시험에 빠지겠어!**"
+
+* *달래야 하는 [밀키](../milky/Milky_Header.md)는 [오피스](../milky/Milky_Header.md#ophis) 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 재귀 전개하여 3회 참수하고, 4개의 [모노폴](../milky/Milky_Header.md#multipole)을 전부 [홀스터](../milky/Milky_Header.md#holster)에 장착했다.*
+* *백 [홀스터](../milky/Milky_Header.md#holster) 두 개는 날개 형태의 [모노폴](../milky/Milky_Header.md#multipole) 한 쌍을 이뤘고, 레그 [홀스터](../milky/Milky_Header.md#holster) 두 개는 부스터 형태의 [모노폴](../milky/Milky_Header.md#multipole) 한 쌍을 이뤘다.*
+* *달래야 하는 [밀키](../milky/Milky_Header.md)는 회전하면서 날아올랐고, 부스터 사격으로 탄막을 일으켰으며, 날개를 휘둘러 공간을 절단했다.*
+* *미스 [밀키](../milky/Milky_Header.md)는 의도적으로 글리치를 일으켰고, 변칙적인 리드 스킬을 사용하여 신크레티즘 [버디](../buddy/Buddy_Header.md)를 공간 밖으로 이동시켰다.*
+
+> **신크레티즘 [버디](../buddy/Buddy_Header.md):** *(머리를 제외한 8개의 [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)에 **메탈스톰 슈퍼건** 형태의 [바이폴](../milky/Milky_Header.md#multipole)을 장착한다.)* "피난처에서야 누나가 제일 빨랐겠지."
+>
+> *(달래야 하는 [밀키](../milky/Milky_Header.md)를 향해 분당 **8,000,000** 발의 [심판의 화살](../buddy/Buddy_Header.md#judgment-bolt)을 발사한다.)* "**하지만 나는 피난처도 잃었고, 누나도 잃었어!**"
+
+* *달래야 하는 [밀키](../milky/Milky_Header.md)는 모든 [홀스터](../milky/Milky_Header.md#holster)에 날개 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 전개하고 회전시켜 파라솔 컷을 작동시켰지만 손쉽게 뚫렸다.*
+* *신크레티즘 [버디](../buddy/Buddy_Header.md)는 [아스트라페](../boss/Boss_Header.md#astrape) 형태의 [다이폴](../milky/Milky_Header.md#multipole)을 들고 뛰어들었으나, 달래야 하는 [밀키](../milky/Milky_Header.md)는 괴성을 지르며 밀어내 버렸다.*
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** *([성흔안](../buddy/Buddy_Header.md#stigmata-eyes)에 선글라스를 착용하고 시가를 문다.)* "**Yippee-ki-yay!**"
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *(달래야 하는 [밀키](../milky/Milky_Header.md)가 다가오자, 호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬의 선글라스를 벗긴다.)* "**정신 차려 미친 소크라테스야!**"
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** *(티르소스-카두케우스 형태의 [바이폴](../milky/Milky_Header.md#multipole)로 달래야 하는 [밀키](../milky/Milky_Header.md)를 찔렀다.)* "**한 치의 오차도 없이 계획한 대로거든?**"
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *([아스트라페](../boss/Boss_Header.md#astrape) 형태의 [다이폴](../milky/Milky_Header.md#multipole)로 달래야 하는 [밀키](../milky/Milky_Header.md)를 찔렀다.)* "**사실 잘 모르는데 아는 척 하는 거잖아!**"
+
+> **신크레티즘 [버디](../buddy/Buddy_Header.md):** *(달래야 하는 [밀키](../milky/Milky_Header.md)를 찢어버린다.)* "**지이이이랄들을 하고 자빠졌네!**"
+
+* *달래야 하는 [밀키](../milky/Milky_Header.md)는 [홀스터](../milky/Milky_Header.md#holster)를 어깨 뒤에 2개, 머리 뒤에 2개, 철가면 앞에 2개 배치하고, [성흔안](../buddy/Buddy_Header.md#stigmata-eyes) 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 전부 장착했다.*
+* *달래야 하는 [밀키](../milky/Milky_Header.md)는 자신의 머리를 철가면 형태의 [모노폴](../milky/Milky_Header.md#multipole)로 전개했고, [융합로](../milky/Milky_Header.md#fusion-core)를 [애퍼래터스](../buddy/Buddy_Header.md#apparatus) 삼아 전신을 복구하기 시작했다.*
+
+> **마더 [밀키](../milky/Milky_Header.md):** *([운명의 수레바퀴](../misfortune/Misfortune_Header.md#rota-fortunae) 형태의 [다이폴](../milky/Milky_Header.md#multipole)을 전개한다.)* "네 어미가 부러운 게로구나!"
+>
+> *(달래야 하는 [밀키](../milky/Milky_Header.md)의 사지를 다시 한 번 찢어놓는다.)* "**하지만 그것은 네 어미가 원하는 모습이 아니란다!**"
+
+> **미스 [밀키](../milky/Milky_Header.md):** *([코르누코피아](../misfortune/Misfortune_Header.md#cornucopia) 형태의 [바이폴](../milky/Milky_Header.md#multipole)을 부어 달래야 하는 [밀키](../milky/Milky_Header.md)의 사지와 [모노폴](../milky/Milky_Header.md#multipole)을 터뜨린다.)* "흉측하기도 해라..."
+
+> **신크레티즘 [버디](../buddy/Buddy_Header.md):** *(오른쪽 어깨의 [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)으로 [코르누코피아](../misfortune/Misfortune_Header.md#cornucopia) 형태의 [바이폴](../milky/Milky_Header.md#multipole)을 뺏는다.)* "..."
+
+> **미스 [밀키](../milky/Milky_Header.md):** *(신크레티즘 [버디](../buddy/Buddy_Header.md)의 용광로를 끌어안는다.)* "어머, 미안! 그게 너였구나?"
+
+> **달래야 하는 [밀키](../milky/Milky_Header.md):** *(자신의 머리를 뜯어서 호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스에게 던져준다.)* "sive deus, sive dea (신이시든 여신이시든),"
+>
+> *(머리를 발사기 형태의 [모노폴](../milky/Milky_Header.md#multipole)로 전개하고, 몸통을 드론 형태의 [홀스터](../milky/Milky_Header.md#holster)로 전개한다.)* "혹은 불리고 싶은 어떤 이름이시든,"
+>
+> *(호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스가 무형 미사일을 발사한다.)* "**우리의 영혼 절반을 바치오니 상대의 영혼을 가져가소서!**"
+
+> **신크레티즘 [버디](../buddy/Buddy_Header.md):** *(지면을 박차고 날아오른 뒤, [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)의 안광으로 무형 미사일을 요격한다.)* "**으아악! 저게 뭐야?**"
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스:** *(무형 미사일 365,000개를 동시에 발사한다.)* "*__너희들이 니르고져 ᄒᆞᆯ 배 이신 사명의 실체이니라!__*"
+
+> **신크레티즘 [버디](../buddy/Buddy_Header.md):** *([성흔안](../buddy/Buddy_Header.md#stigmata-eyes)의 안광을 끈다.)* "그래... 우리가 서로 싸우게 된 이상 피할 수 없는 일이었겠지..."
+>
+> *([팔괘](../buddy/Buddy_Header.md#bagua)를 최대 출력으로 가동해서 포털을 생성한 뒤, 모든 무형 미사일을 담는다.)* "내부의 존재들에게는 고마웠어."
+>
+> *([사태극](../milky/Milky_Header.md#sitaegeuk)을 최대 출력으로 가동해서 달래야 하는 [밀키](../milky/Milky_Header.md) 뒤로 이동한다.)* "하지만 나는 이곳에 어울리기에는 완벽하지 않은 것 같아."
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *(공허 폭풍을 일으켜 달래야 하는 [밀키](../milky/Milky_Header.md)를 제압한다.)* "우리도 자네 같은 피난처를 만나서 영광이었다네."
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** *(호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스를 향해 성혈유도탄을 발사한다.)* "하여간 뱀 같은 년 닮아가지고는..."
+
+> **신크레티즘 [버디](../buddy/Buddy_Header.md):** *(달래야 하는 [밀키](../milky/Milky_Header.md)의 무형에 소멸되어 간다.)* "하하하... 소멸까지도 함께해 줘서 고마워, 내부의 존재들아..."
+>
+> *(철가면을 벗는다.)* "**이제 사명을 끝낼 시간이야!**"
+
+* *신크레티즘 [버디](../buddy/Buddy_Header.md)의 머리가 분리되면서 [라아자젤](../buddy/Buddy_Header.md#la'azazel)이 날아올랐고, [라아자젤](../buddy/Buddy_Header.md#la'azazel)은 카람빗 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 물고 있었다.*
+* *[라아자젤](../buddy/Buddy_Header.md#la'azazel)은 [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)의 안광으로 무형 미사일을 간신히 피했고, 달래야 하는 [밀키](../milky/Milky_Header.md)의 손목을 묶고 있는 [지옥](./Messengers_Header.md#hell)의 [날개](./Messengers_Header.md#wings)를 도려냈다.*
+* *신크레티즘 [버디](../buddy/Buddy_Header.md)는 [날개](./Messengers_Header.md#wings)가 꺼지면서 쓰러졌지만, 악한 존재들은 달래야 하는 [밀키](../milky/Milky_Header.md)와 호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스를 떠났다.*
+* *하지만 모든 [날개](./Messengers_Header.md#wings)를 잃은 외부의 [밀키](../milky/Milky_Header.md)와 [오피스](../milky/Milky_Header.md#ophis)에게 주어진 [날개](./Messengers_Header.md#wings) 에너지는 더 이상 없었고, 그들은 소멸되기 시작했다.*
+
+> **무형 [밀키](../milky/Milky_Header.md)(High):** *(눈물을 흘린다.)* "**오빠... 미안... 모두...**"
+>
+> *(형체가 유리 조각처럼 깨진다.)* "**모두... 사랑해...**"
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 멀티모달리즘(Small):** *(작아지다가 사라진다.)* "네 [날개](./Messengers_Header.md#wings)는 네가 가지고 있어... 빼앗기지 말고..."
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 에피테트:** *(입자가 되어 흩어진다.)* "우리는 영혼의 절반이 아닌 전부를 잃었고, 우리의 생명까지 내줘 버렸네..."
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 그리고리:** *(재 속으로 가라앉는다.)* "용광로의 주인을 기대게 하라... 외부가 없다면 내부도 없으리라..."
+
+* *신크레티즘 [버디](../buddy/Buddy_Header.md)가 깨어났을 때는 [라아자젤](../buddy/Buddy_Header.md#la'azazel)이 주변을 빙글빙글 돌고 있었고,* *__이미 모든 것이 끝나 있었다.__*
+* *그 순간, 카람빗 형태의 [모노폴](../milky/Milky_Header.md#multipole)이 신크레티즘 [버디](../buddy/Buddy_Header.md)의 등을 깊숙이 꿰뚫으며 [연옥](./Messengers_Header.md#purgatorium)의 [날개](./Messengers_Header.md#wings)를 도려내 버렸다.*
+
+> **[버디](../buddy/Buddy_Header.md):** *(검은 눈물과 죄악을 쏟으며 쓰러진다.)* "**크아아아아아아악!!!**"
+
+> **[아자젤](../buddy/Buddy_Header.md#la'azazel):** *(피 묻은 카람빗을 바닥에 떨어뜨린다.)* "*__목자여, 그 사명으로 말미암아 어린 양을 모두 구하지 못하였구나!__*"
+>
+> *([버디](../buddy/Buddy_Header.md)의 등에 악한 영들을 흘려보낸다.)* "*__그 이끌고 있는 자는 그 시중들고 있는 자와도 같이 되리라!__*"
+
+* *악한 권세들은 이미 피난처를 에워싸고 있었고,* *__악한 영들들은 이미 속죄 제물 안으로 들어가 있었다.__*
+* *도려내진 신크레티즘의 [날개](./Messengers_Header.md#wings) 위로 달래야 하는 [날개](./Messengers_Header.md#wings)가 내려오며, 피난처는 적그리스도로서 다시 태어났다.*
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** "우리는 끊임없이 추락하고 있는 것이 아닌가? 뒤로, 옆으로, 앞으로, 모든 방향으로 말이다.
+>
+> **아직도 위와 아래가 존재하는가?**"
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** "**우리는 스스로 존재하는 자가 아니다...**"
+
+> **미스 [밀키](../milky/Milky_Header.md):** "외부가 없다면 내부도 없으리라고 했던가?"
+
+> **마더 [밀키](../milky/Milky_Header.md):** "우리는 흙이니 흙으로 돌아갈 것이니라..."
+
+* *내부의 존재들은 외부의 존재들을 잃었고, 그들은 [날개](./Messengers_Header.md#wings) 속에 갇혀서 아무것도 할 수가 없었다.*
+* *누군가는... 잔을...*
+
+> **거짓되고 기만적인 신들의 시대에 거하였던 자:** *(잔을 깨뜨린다.)* "참담하구나..."
 
 ---
 
 ## concept
 
-* 사자들은 다른 신이 아니라 새겨진 우상(Graven Image)으로 구현되었다.
+* 사자들은 다른 신이 아니라 '새겨진 우상(Graven Image)'으로 구현되었다.
   - 종교적 에피테트가 아니라 비평학적 사실을 바탕으로 구상되었다.
   - 천사나 악마보다는 베헤못과 리워야단에 가깝게 묘사된다.
 
@@ -1318,7 +1451,7 @@
 **C, D (아나피엘(עַנְפִיאֵל)) / A, B, L (아나피엘 YHWH(עַנְפִיאֵל יְיָ))(יְיָ 표현은 יהוה 표현의 서기용 약어)**
   - [속죄](./Messengers_Header.md#redemption) -- *불채찍 60대*
   - *[천국](./Messengers_Header.md#heaven) 묘사에 대한 제한*
-  - *새겨진 우상(Graven Image)* -- 사명
+  - *'새겨진 우상(Graven Image)'* -- 사명
 
 ```text
 4Q530 2 ii 2
@@ -1333,15 +1466,7 @@ Kawān, Text C:1-2
 
 * **제2성전기 묵시문학 -- 거인의 서(마웨이가 순종할 수 있었던 사명들)**
   - 사자들 -- 신학
-  - *새겨진 우상(Graven Image)* -- 사명
-
-```text
-EPHESIANS 6:12
-  ὅτι οὐκ ἔστιν ἡμῖν ἡ πάλη πρὸς αἷμα καὶ σάρκα, ἀλλὰ πρὸς τὰς ἀρχάς, πρὸς τὰς ἐξουσίας, πρὸς τοὺς κοσμοκράτορας τοῦ σκότους τούτου, πρὸς τὰ πνευματικὰ τῆς πονηρίας ἐν τοῖς ἐπουρανίοις.
-```
-
-* **영적 전쟁**
-  - [프리퀄](#prequel) -- 문장, *악한 권세들*
+  - *'새겨진 우상(Graven Image)'* -- 사명
 
 ```text
 1 ENOCH 15:8
@@ -1352,6 +1477,14 @@ EPHESIANS 6:12
 
 * **네피림의 최후**
   - [프리퀄](#prequel) -- 문장, *악한 영들*
+
+```text
+EPHESIANS 6:12
+  ὅτι οὐκ ἔστιν ἡμῖν ἡ πάλη πρὸς αἷμα καὶ σάρκα, ἀλλὰ πρὸς τὰς ἀρχάς, πρὸς τὰς ἐξουσίας, πρὸς τοὺς κοσμοκράτορας τοῦ σκότους τούτου, πρὸς τὰ πνευματικὰ τῆς πονηρίας ἐν τοῖς ἐπουρανίοις.
+```
+
+* **영적 전쟁**
+  - [프리퀄](#prequel) -- 문장, *악한 권세들*
 * **MATTHEW 25:14-30**
   - [신성 모독](#blasphemy) -- "악하고 게으른 종", "땅에 묻어 둘 수 있으나"
 * **Majestic plural (장엄 복수)**
@@ -1389,17 +1522,8 @@ ROMANS 8:28
 * **모든 것이 합력하여 선을 이루느니라**
   - [완곡어법](#euphemism) -- "그 선 안으로, 모든 것들이 계속하여 합력하게 되고 있음을 너희는 알지 못하느냐?"
   - [위아래](#up-down) -- '그 선 안으로, 모든 것들이 계속하여 합력하는'
-
-```text
-LUKE 22:26
-  ὑμεῖς δὲ οὐχ οὕτως, ἀλλ’ ὁ μείζων [ ἐν ὑμῖν (𝔓⁷⁵, ℵ, B, D, L, W, Θ, Ψ, 𝔐) / om. (itᵃ, itᵉ) ] [ γινέσθω (𝔓⁷⁵, ℵ, B, D, L, W, Θ, Ψ, 070, 0211, 33, lat, cop, Cyr) / γενέσθω (𝔐, 579, TR) ] ὡς ὁ νεώτερος, καὶ ὁ ἡγούμενος ὡς [ ὁ διακονῶν (𝔓⁷⁵, ℵ, B, L, W, Θ, Ψ, 33, 𝔐) / διακονῶν (D, 070, 565) ].
-```
-
-* **섬김과 겸손**
-  - [완곡어법](#euphemism) -- "그 이끌고 있는 자는 그 시중들고 있는 자와도 같이 되리라!"
-  - [위아래](#up-down) -- "우리 가운데서 그 더 큰 자는 그 더 젊은 자처럼 계속되어야 하고, 그리고 그 이끌고 있는 자는 그 시중들고 있는 자와도 같이!"
 * **Ῥέα**
-  - [위아래](#up-down) -- "새겨진 우상(Graven Image) 엄마"
+  - [위아래](#up-down) -- "'새겨진 우상(Graven Image)' 엄마"
 * **Φιλύρα**
   - [위아래](#up-down) -- "간음한 새엄마"
 * **Ἀμάλθεια**
@@ -1422,8 +1546,6 @@ The Lives and Opinions of Eminent Philosophers, Book VI. 54
 
 * **디오게네스에 대한 플라톤의 평가**
   - [유리 멘탈](#fragile) -- "미친 소크라테스"
-* **바벨탑**
-  - [철거](#demolition) -- *불법 건축물*
 
 ```text
 JOHN 1:5
@@ -1433,6 +1555,9 @@ JOHN 1:5
 * **빛이 어둠에 비치되 어둠이 깨닫지 못하더라**
   - [완곡어법](#euphemism) -- "온화함이 달래야 하는 하늘 속에서 계속 비추고 있으되, 달래야 하는 하늘은 그것을 깨닫지 못하였도다."
   - [철거](#demolition) -- "빛이 어둠 속에서 비쳤다."
+
+* **바벨탑**
+  - [철거](#demolition) -- *불법 건축물*
 
 ```text
 4Q530 7 ii 4–5
@@ -1477,25 +1602,9 @@ Kawān, Text G:1-11
   - **미스 [밀키](../milky/Milky_Header.md)**
 * **[Mater Meilichia](../milky/Milky_Header.md)**
   - **마더 [밀키](../milky/Milky_Header.md)**
-* **[Dios Meilichios](../milky/Milky_Header.md)**
+* **[Zeus(Dios) Meilichios](../milky/Milky_Header.md)**
 * **[Ἀστραπή](../boss/Boss_Header.md)**
-  - **호 [오피스](../milky/Milky_Header.md#ophis) 호 디에우스**
-
-```text
-1 ENOCH 71:14
-  ወመጽአ፡ኀቤየ፡ውእቱ፡መልአክ፡ወተሰአለኒ፡በቃሉ፡ወይቤለኒ፡
-  አንተ፡ውእቱ፡ወልደ፡ብእሲ፡ዘተወለድከ፡ለጽድቅ፤
-  ወጽድቅ፡ይኀድር፡ላዕሌከ፤
-  ወጽድቀ፡ርእሰ፡መዋዕል፡ኢይኀድገከ።
-```
-
-> *그리고 그 천사가 내게로 와서, 그리고 나에게 문안하며 그의 음성으로, 그리고 내게 말하였다.*
-> *네가 바로 의를 위하여 태어난 인자이니라;*
-> *그리고 의가 네 위에 머무니라;*
-> *그리고 날들의 머리의 의가, 너를 떠나지 아니하리라.*
-
-* **제2성전기 인자 개념**
-  - [재탄생](#rebirth) -- "네가 바로 의를 위하여 태어난 인자이니라."
+  - **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스**
 
 ```text
 Ecce Homo, Zarathustra § 1
@@ -1510,19 +1619,6 @@ Ecce Homo, Zarathustra § 1
   - [재탄생](#rebirth) -- *(기병 전술)*
 
 ```text
-The Gay Science, § 125
-  Habt ihr nicht von jenem tollen Menschen gehört, der am hellen [ Vormittage (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Vormittag (𝔊𝔒𝔄) ] eine Laterne anzündete, auf den Markt lief und unaufhörlich schrie: „Ich suche Gott! Ich suche Gott!“ -- Da dort gerade Viele von Denen [ zusammen standen (𝔇₁) / zusammenstanden (𝔐ᵖ, 𝔇₂, KGW) ], welche nicht an Gott glaubten, so erregte er ein [ grosses (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / großes (𝔊𝔒𝔄) ] Gelächter. Ist er denn verloren gegangen? sagte der Eine. Hat er sich verlaufen wie ein Kind? sagte der Andere. Oder hält er sich versteckt? Fürchtet er sich vor uns? Ist er zu Schiff gegangen? ausgewandert? -- so schrien und lachten sie durcheinander.
-  Der tolle Mensch sprang mitten unter sie und durchbohrte sie mit seinen Blicken. „Wohin ist Gott? rief er, ich will es euch sagen! Wir haben ihn [ getödtet (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / getötet (𝔊𝔒𝔄) ], -- ihr und ich! Wir Alle sind seine Mörder! Aber wie haben wir dies [ gethan? (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / getan? (𝔊𝔒𝔄) ] Wie vermochten wir das Meer auszutrinken? Wer gab uns den Schwamm, um den ganzen Horizont wegzuwischen? Was [ thaten (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / taten (𝔊𝔒𝔄) ] wir, als wir diese Erde von ihrer Sonne losketteten? Wohin bewegt sie sich nun? Wohin bewegen wir uns? Fort von allen Sonnen? Stürzen wir nicht fortwährend? Und rückwärts, seitwärts, vorwärts, nach allen Seiten? [ Giebt es (𝔐ᵖ) / Gibt es (𝔇₁, 𝔇₂, KGW, 𝔊𝔒𝔄) ] noch ein Oben und ein Unten? Irren wir nicht wie durch ein unendliches Nichts? Haucht uns nicht der leere Raum an? Ist es nicht kälter geworden? Kommt nicht immerfort Nacht und mehr Nacht? Müssen nicht Laternen am [ Vormittage (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Vormittag (𝔊𝔒𝔄) ] angezündet werden? Hören wir noch nichts von dem Lärm der [ Todtengräber (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Totengräber (𝔊𝔒𝔄) ], welche Gott begraben? Riechen wir noch nichts von der göttlichen Verwesung? -- auch Götter verwesen! Gott ist [ todt! (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / tot! (𝔊𝔒𝔄) ] Gott bleibt [ todt! (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / tot! (𝔊𝔒𝔄) ] Und wir haben ihn [ getödtet! (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / getötet! (𝔊𝔒𝔄) ] Wie trösten wir uns, die Mörder aller Mörder? Das Heiligste und Mächtigste, was die Welt bisher [ besass (𝔇₁, 𝔇₂) / besaß (𝔐ᵖ, KGW, 𝔊𝔒𝔄) ], es ist unter unseren Messern verblutet, -- wer wischt dies Blut von uns ab? Welches Wasser vermöchte uns zu reinigen? Welche Sühnfeiern, welche heiligen Spiele werden wir erfinden müssen? Ist nicht die Grösse dieser [ That (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Tat (𝔊𝔒𝔄) ] zu gross für uns? Müssen wir nicht selber zu Göttern werden, um nur ihrer würdig zu erscheinen? Es gab nie eine grössere [ That (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Tat (𝔊𝔒𝔄) ], -- und wer nun immer nach uns geboren wird, gehört um dieser [ That (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Tat (𝔊𝔒𝔄) ] willen in eine höhere Geschichte, als alle Geschichte bisher war!“
-  Hier schwieg der tolle Mensch und sah wieder seine Zuhörer an: auch sie schwiegen und blickten befremdet auf ihn. Endlich warf er seine Laterne auf den Boden, [ dass (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / daß (𝔊𝔒𝔄) ] sie in Stücke sprang und erlosch. „Ich komme zu früh, sagte er dann, ich bin noch nicht an der Zeit. Dies ungeheure [ Ereigniss (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Ereignis (𝔊𝔒𝔄) ] ist noch unterwegs und wandert, -- es ist noch nicht bis zu den Ohren der Menschen gedrungen. Blitz und Donner brauchen Zeit, das Licht der Gestirne braucht Zeit, [ Thaten (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Taten (𝔊𝔒𝔄) ] brauchen Zeit, auch nachdem sie [ gethan (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / getan (𝔊𝔒𝔄) ] sind, um gesehen und gehört zu werden. Diese [ That (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Tat (𝔊𝔒𝔄) ] ist ihnen immer noch ferner, als die fernsten Gestirne, -- und doch haben sie dieselbe [ gethan!“ (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / getan!“ (𝔊𝔒𝔄) ]
-  Man erzählt noch, [ dass (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / daß (𝔊𝔒𝔄) ] der tolle Mensch desselben Tages in verschiedene Kirchen eingedrungen sei und darin sein Requiem aeternam [ deo (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Deo (𝔊𝔒𝔄) ] angestimmt habe. Hinausgeführt und zur Rede gesetzt, habe er immer nur dies entgegnet: „Was sind denn diese Kirchen noch, wenn sie nicht die Grüfte und Grabmäler Gottes sind?“
-```
-
-* **[ Giebt es (𝔐ᵖ) / Gibt es (𝔇₁, 𝔇₂, KGW, 𝔊𝔒𝔄) ] noch ein Oben und ein Unten? (아직도 위와 아래가 존재하는가?)**
-  - 사자들 -- *위도 아래도 없는 새끼*
-* **Requiem aeternam [ deo (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Deo (𝔊𝔒𝔄) ] (신에게 영원한 안식을)**
-  - **죽은 자를 위한 기도**
-
-```text
 2 MACCABEES 12:44
   εἰ [ μὴ γὰρ (A, Ed. Göttingen, Rahlfs) / γὰρ μὴ (V, L, Ed. Sixtina) ] τοὺς προπεπτωκότας ἀναστῆναι προσεδόκα, [ περισσὸν καὶ ληρῶδες (A, Ed. Göttingen, Rahlfs) / περισσὸν ἂν ἦν καὶ ληρῶδες (V, L, 𝔐, La/Vulg, Ed. Sixtina) ] ὑπὲρ [ νεκρῶν (A, V, L, Ed. Göttingen) / τῶν νεκρῶν (𝔐) ] [ εὔχεσθαι (A, Ed. Göttingen, Rahlfs) / προσεύχεσθαι (V, L, 𝔐, Ed. Sixtina) ]
 ```
@@ -1532,31 +1628,6 @@ The Gay Science, § 125
 * **נְהַר דִּי-נ֥וּר (네하르 디누르)(Book of Daniel, 1 ENOCH, 3 ENOCH)**
   - [연옥](./Messengers_Header.md#purgatorium) -- 연출
   - [신곡](#comedy) -- "죽은 자를 위한 기도"
-* **Pschent를 쓰고 Thyrsus와 Caduceus를 들고 있는 [Agathodaemon](../misfortune/Misfortune_Header.md)**  
-  - [재탄생](#rebirth) -- *(티르소스-카두케우스 형태의 [바이폴](../milky/Milky_Header.md#multipole))*
-  - [신곡](#comedy) -- *(죄악이 흥건한 티르소스-카두케우스)*
-  - [제우스](#zeus) -- *([스피릿](../misfortune/Misfortune_Header.md#spirit)의 프센트와 티르소스-카두케우스)*
-
-```text
-3 ENOCH 9:4
-  כמלוא עולם וקבע בי שלוש מאות ששים וחמשת אלפים עינים.
-```
-
-* **365,000개의 눈**
-  - [신곡](#comedy) -- "죽은 자를 위한 기도 365,000개"
-
-```text
-LA COMMEDIA DI DANTE ALIGHIERI Inf. I, 67-72
-  Non omo, omo già fui,
-  e li parenti miei furon lombardi,
-  mantoani per patrïa ambedui.
-  Nacqui sub Iulio, ancor che fosse tardi,
-  e vissi a Roma sotto 'l buono Augusto
-  nel tempo de li dèi falsi e bugiardi.
-```
-
-* **nel tempo de li dèi falsi e bugiardi (거짓되고 기만적인 신들의 시대에)**
-  - [신곡](#comedy) -- "**거짓되고 기만적인 신들의 시대에**"
 
 ```text
 1 ENOCH 41:9
@@ -1608,6 +1679,10 @@ REVELATION 3:16
   - [가시](#thorn) -- "미지근해지지 않도록"
 * **2 CORINTHIANS 12:7**
   - [가시](#thorn) -- "사탄의 사자"
+* **Pschent를 쓰고 Thyrsus와 Caduceus를 들고 있는 [Agathodaemon](../misfortune/Misfortune_Header.md)**  
+  - [재탄생](#rebirth) -- *(티르소스-카두케우스 형태의 [바이폴](../milky/Milky_Header.md#multipole))*
+  - [신곡](#comedy) -- *(죄악이 흥건한 티르소스-카두케우스)*
+  - [제우스](#zeus) -- *([스피릿](../misfortune/Misfortune_Header.md#spirit)의 프센트와 티르소스-카두케우스)*
 * **Infancy Gospel of Thomas 2:2–4, 3:1–3**
   - [제우스](#zeus) -- "진흙으로 새를 빚는 초능력자? 아니면 경외하지 않는 자를 석화시키는 폭군?"
 * **Platon, Gorgias 523e–524a**
@@ -1618,9 +1693,6 @@ REVELATION 3:16
   - [첫 데이트](#first-date) -- "사내 연애는 엄격하게 금지되어 있다는 거 잊으셨나요?"
 * **The Scourge of Love (Isaac of Nineveh)**
   - [첫 데이트](#first-date) -- 게힌놈과 네하르 디누르의 동일성
-* **Cup of Elijah (REVELATION 이후)**  
-**Spilling the wine for the plagues (Elegy 요소)**
-  - [첫 데이트](#first-date) -- 잔(제한적 인용)
 
 ```text
 The Johannine Comma (1 JOHN 5:7-8, vgᶜˡ)
@@ -1629,3 +1701,91 @@ The Johannine Comma (1 JOHN 5:7-8, vgᶜˡ)
 
 * **요한의 콤마**
   - [논 카논](#non-canon) -- 문장
+
+```text
+The Gay Science, § 125
+  Habt ihr nicht von jenem tollen Menschen gehört, der am hellen [ Vormittage (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Vormittag (𝔊𝔒𝔄) ] eine Laterne anzündete, auf den Markt lief und unaufhörlich schrie: „Ich suche Gott! Ich suche Gott!“ -- Da dort gerade Viele von Denen [ zusammen standen (𝔇₁) / zusammenstanden (𝔐ᵖ, 𝔇₂, KGW) ], welche nicht an Gott glaubten, so erregte er ein [ grosses (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / großes (𝔊𝔒𝔄) ] Gelächter. Ist er denn verloren gegangen? sagte der Eine. Hat er sich verlaufen wie ein Kind? sagte der Andere. Oder hält er sich versteckt? Fürchtet er sich vor uns? Ist er zu Schiff gegangen? ausgewandert? -- so schrien und lachten sie durcheinander.
+  Der tolle Mensch sprang mitten unter sie und durchbohrte sie mit seinen Blicken. „Wohin ist Gott? rief er, ich will es euch sagen! Wir haben ihn [ getödtet (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / getötet (𝔊𝔒𝔄) ], -- ihr und ich! Wir Alle sind seine Mörder! Aber wie haben wir dies [ gethan? (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / getan? (𝔊𝔒𝔄) ] Wie vermochten wir das Meer auszutrinken? Wer gab uns den Schwamm, um den ganzen Horizont wegzuwischen? Was [ thaten (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / taten (𝔊𝔒𝔄) ] wir, als wir diese Erde von ihrer Sonne losketteten? Wohin bewegt sie sich nun? Wohin bewegen wir uns? Fort von allen Sonnen? Stürzen wir nicht fortwährend? Und rückwärts, seitwärts, vorwärts, nach allen Seiten? [ Giebt es (𝔐ᵖ) / Gibt es (𝔇₁, 𝔇₂, KGW, 𝔊𝔒𝔄) ] noch ein Oben und ein Unten? Irren wir nicht wie durch ein unendliches Nichts? Haucht uns nicht der leere Raum an? Ist es nicht kälter geworden? Kommt nicht immerfort Nacht und mehr Nacht? Müssen nicht Laternen am [ Vormittage (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Vormittag (𝔊𝔒𝔄) ] angezündet werden? Hören wir noch nichts von dem Lärm der [ Todtengräber (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Totengräber (𝔊𝔒𝔄) ], welche Gott begraben? Riechen wir noch nichts von der göttlichen Verwesung? -- auch Götter verwesen! Gott ist [ todt! (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / tot! (𝔊𝔒𝔄) ] Gott bleibt [ todt! (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / tot! (𝔊𝔒𝔄) ] Und wir haben ihn [ getödtet! (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / getötet! (𝔊𝔒𝔄) ] Wie trösten wir uns, die Mörder aller Mörder? Das Heiligste und Mächtigste, was die Welt bisher [ besass (𝔇₁, 𝔇₂) / besaß (𝔐ᵖ, KGW, 𝔊𝔒𝔄) ], es ist unter unseren Messern verblutet, -- wer wischt dies Blut von uns ab? Welches Wasser vermöchte uns zu reinigen? Welche Sühnfeiern, welche heiligen Spiele werden wir erfinden müssen? Ist nicht die Grösse dieser [ That (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Tat (𝔊𝔒𝔄) ] zu gross für uns? Müssen wir nicht selber zu Göttern werden, um nur ihrer würdig zu erscheinen? Es gab nie eine grössere [ That (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Tat (𝔊𝔒𝔄) ], -- und wer nun immer nach uns geboren wird, gehört um dieser [ That (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Tat (𝔊𝔒𝔄) ] willen in eine höhere Geschichte, als alle Geschichte bisher war!“
+  Hier schwieg der tolle Mensch und sah wieder seine Zuhörer an: auch sie schwiegen und blickten befremdet auf ihn. Endlich warf er seine Laterne auf den Boden, [ dass (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / daß (𝔊𝔒𝔄) ] sie in Stücke sprang und erlosch. „Ich komme zu früh, sagte er dann, ich bin noch nicht an der Zeit. Dies ungeheure [ Ereigniss (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Ereignis (𝔊𝔒𝔄) ] ist noch unterwegs und wandert, -- es ist noch nicht bis zu den Ohren der Menschen gedrungen. Blitz und Donner brauchen Zeit, das Licht der Gestirne braucht Zeit, [ Thaten (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Taten (𝔊𝔒𝔄) ] brauchen Zeit, auch nachdem sie [ gethan (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / getan (𝔊𝔒𝔄) ] sind, um gesehen und gehört zu werden. Diese [ That (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Tat (𝔊𝔒𝔄) ] ist ihnen immer noch ferner, als die fernsten Gestirne, -- und doch haben sie dieselbe [ gethan!“ (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / getan!“ (𝔊𝔒𝔄) ]
+  Man erzählt noch, [ dass (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / daß (𝔊𝔒𝔄) ] der tolle Mensch desselben Tages in verschiedene Kirchen eingedrungen sei und darin sein Requiem aeternam [ deo (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Deo (𝔊𝔒𝔄) ] angestimmt habe. Hinausgeführt und zur Rede gesetzt, habe er immer nur dies entgegnet: „Was sind denn diese Kirchen noch, wenn sie nicht die Grüfte und Grabmäler Gottes sind?“
+```
+
+* **[ Giebt es (𝔐ᵖ) / Gibt es (𝔇₁, 𝔇₂, KGW, 𝔊𝔒𝔄) ] noch ein Oben und ein Unten? (아직도 위와 아래가 존재하는가?)**
+  - 사자들 -- *위도 아래도 없는 새끼*
+  - [비극](#tragedy) -- "**아직도 위와 아래가 존재하는가?**"
+* **Requiem aeternam [ deo (𝔐ᵖ, 𝔇₁, 𝔇₂, KGW) / Deo (𝔊𝔒𝔄) ] (신에게 영원한 안식을)**
+  - 사자들 -- *죽은 자를 위한 기도*
+
+```text
+LUKE 22:26
+  ὑμεῖς δὲ οὐχ οὕτως, ἀλλ’ ὁ μείζων [ ἐν ὑμῖν (𝔓⁷⁵, ℵ, B, D, L, W, Θ, Ψ, 𝔐) / om. (itᵃ, itᵉ) ] [ γινέσθω (𝔓⁷⁵, ℵ, B, D, L, W, Θ, Ψ, 070, 0211, 33, lat, cop, Cyr) / γενέσθω (𝔐, 579, TR) ] ὡς ὁ νεώτερος, καὶ ὁ ἡγούμενος ὡς [ ὁ διακονῶν (𝔓⁷⁵, ℵ, B, L, W, Θ, Ψ, 33, 𝔐) / διακονῶν (D, 070, 565) ].
+```
+
+* **섬김과 겸손**
+  - [완곡어법](#euphemism) -- "그 이끌고 있는 자는 그 시중들고 있는 자와도 같이 되리라!"
+  - [위아래](#up-down) -- "우리 가운데서 그 더 큰 자는 그 더 젊은 자처럼 계속되어야 하고, 그리고 그 이끌고 있는 자는 그 시중들고 있는 자와도 같이!"
+  - [비극](#tragedy) -- "*__그 이끌고 있는 자는 그 시중들고 있는 자와도 같이 되리라!__*"
+
+```text
+1 ENOCH 71:14
+  ወመጽአ፡ኀቤየ፡ውእቱ፡መልአክ፡ወተሰአለኒ፡በቃሉ፡ወይቤለኒ፡
+  አንተ፡ውእቱ፡ወልደ፡ብእሲ፡ዘተወለድከ፡ለጽድቅ፤
+  ወጽድቅ፡ይኀድር፡ላዕሌከ፤
+  ወጽድቀ፡ርእሰ፡መዋዕል፡ኢይኀድገከ።
+```
+
+> *그리고 그 천사가 내게로 와서, 그리고 나에게 문안하며 그의 음성으로, 그리고 내게 말하였다.*
+> *네가 바로 의를 위하여 태어난 인자이니라;*
+> *그리고 의가 네 위에 머무니라;*
+> *그리고 날들의 머리의 의가, 너를 떠나지 아니하리라.*
+
+* **제2성전기 인자 개념**
+  - [재탄생](#rebirth) -- "네가 바로 의를 위하여 태어난 인자이니라."
+  - [비극](#tragedy) -- "*__네가 바로 악을 위하여 태어난 인자이니라.__*"
+
+```text
+3 ENOCH 9:4
+  כמלוא עולם וקבע בי שלוש מאות ששים וחמשת אלפים עינים.
+```
+
+* **365,000개의 눈**
+  - [신곡](#comedy) -- "죽은 자를 위한 기도 365,000개"
+  - [비극](#tragedy) -- *무형 미사일 365,000개*
+
+```text
+LA COMMEDIA DI DANTE ALIGHIERI Inf. I, 67-72
+  Non omo, omo già fui,
+  e li parenti miei furon lombardi,
+  mantoani per patrïa ambedui.
+  Nacqui sub Iulio, ancor che fosse tardi,
+  e vissi a Roma sotto 'l buono Augusto
+  nel tempo de li dèi falsi e bugiardi.
+```
+
+* **nel tempo de li dèi falsi e bugiardi (거짓되고 기만적인 신들의 시대에)**
+  - [신곡](#comedy) -- "**거짓되고 기만적인 신들의 시대에**"
+  - [비극](#tragedy) -- 거짓되고 기만적인 신들의 시대에 거하였던 자
+
+* **Cup of Elijah (REVELATION 이후)**  
+**Spilling the wine for the plagues (Elegy 요소)**
+  - [첫 데이트](#first-date) -- 잔(제한적 인용)
+  - [비극](#tragedy) -- *(잔을 깨뜨린다.)*
+
+* **REVELATION 12:9**
+  - [비극](#tragedy) -- *옛 뱀*, **호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스**
+* **1 JOHN 2:18**
+  - [비극](#tragedy) -- *적그리스도*
+* **PSALMS 22:1, MATTHEW 27:46**
+  - [비극](#tragedy) -- "**어찌하여 [융합로](../milky/Milky_Header.md#fusion-core)의 주인을 버리셨습니까?**"
+* **OVID, Fasti III.429–430**
+  - [비극](#tragedy) -- *'두 숲 사이(Inter duos lucos)'*, *'라스나(Rasna)'의 피난처*
+* **1 CORINTHIANS 10:13**
+  - [비극](#tragedy) -- "만드시리라... 시험과 함께, 밖으로 나가는 길이; **능히 견디어 낼 수 있도록!**"
+* **MATTHEW 6:13, LUKE 11:4**
+  - [비극](#tragedy) -- "**차라리 나는 시험에 빠지겠어!**"
+* **LEVITICUS 16:8, 1 ENOCH 10:4**
+  - [비극](#tragedy) -- *아자젤*, [라아자젤](../buddy/Buddy_Header.md#la'azazel)
+* **EXODUS 3:14**
+  - [비극](#tragedy) -- "**스스로 존재하는 자**"
+* **GENESIS 3:19**
+  - [비극](#tragedy) -- "흙이니 흙으로 돌아갈 것이니라."

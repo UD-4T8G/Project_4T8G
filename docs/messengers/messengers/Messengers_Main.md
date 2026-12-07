@@ -633,6 +633,8 @@
 
 > **[보스](../boss/Boss_Header.md):** "저기... [버디](../buddy/Buddy_Header.md) 씨의 집은 '**두**다엘(**Du**dael)'이 아니라 '**두** 숲 사이(Inter **du**os lucos)'고, 뾰족한 바위가 깔아뭉개는 건 [라아자젤](../buddy/Buddy_Header.md#la'azazel) 씨가 아니라 '아자젤' 씨예요... 그 위치는 저도 모르지만, 아마도 '마스테마' 씨가 알고 있을 거예요."
 
+* *'아자젤'은 '그리고리(거룩한 파수꾼)'의 일원이자 악한 권세이고, '마스테마'는 악한 영들의 우두머리이자 악한 권세이다.*
+
 > **무형 [밀키](../milky/Milky_Header.md)(Low):** *(얼굴이 빨개진다.)* "젠장!"
 
 > **[보스](../boss/Boss_Header.md):** *(씁쓸하게 웃는다.)* '사고만 치는 줄 알았더니, 이런 모습이 있을 줄은 몰랐네요... 사명도 거의 다 끝나가는데...'
@@ -946,7 +948,7 @@
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 에피테트:** *(죽은 자를 위한 기도를 읽는다.)* "설마 망자한테 진 거야?"
 
-> **무형 [밀키](../milky/Milky_Header.md)(High):** *(기절한다.)* "**[멀티폴](../milky/Milky_Header.md#multipole)... 모달리즘...**"
+> **무형 [밀키](../milky/Milky_Header.md)(High):** *(기절한다.)* "**양태... [멀티폴](../milky/Milky_Header.md#multipole)이...**"
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 그리고리:** *(꼬리로 호 [오피스](../milky/Milky_Header.md#ophis) 호 멀티모달리즘을 수복시킨다.)* "**이런 젠장! 네가 참수되어 있을 줄은 몰랐네!**"
 
@@ -1402,17 +1404,17 @@
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 그리고리:** *(재 속으로 가라앉는다.)* "용광로의 주인을 기대게 하라... 외부가 없다면 내부도 없으리라..."
 
-* *신크레티즘 [버디](../buddy/Buddy_Header.md)가 깨어났을 때는 [라아자젤](../buddy/Buddy_Header.md#la'azazel)이 주변을 빙글빙글 돌고 있었고,* *__이미 모든 것이 끝나 있었다.__*
+* *신크레티즘 [버디](../buddy/Buddy_Header.md)가 깨어났을 때는 [라아자젤](../buddy/Buddy_Header.md#la'azazel)이 주변을 빙글빙글 돌고 있었고,* *__모든 것은 이미 끝나 있었다.__*
 * *그 순간, 카람빗 형태의 [모노폴](../milky/Milky_Header.md#multipole)이 신크레티즘 [버디](../buddy/Buddy_Header.md)의 등을 깊숙이 꿰뚫으며 [연옥](./Messengers_Header.md#purgatorium)의 [날개](./Messengers_Header.md#wings)를 도려내 버렸다.*
 
 > **[버디](../buddy/Buddy_Header.md):** *(검은 눈물과 죄악을 쏟으며 쓰러진다.)* "**크아아아아아아악!!!**"
 
-> **[아자젤](../buddy/Buddy_Header.md#la'azazel):** *(피 묻은 카람빗을 바닥에 떨어뜨린다.)* "*__목자여, 그 사명으로 말미암아 어린 양을 모두 구하지 못하였구나!__*"
+> **[아자젤](../buddy/Buddy_Header.md#la'azazel):** *(카람빗 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 바닥에 떨어뜨린다.)* "*__목자여, 그 사명으로 말미암아 어린 양을 모두 구하지 못하였구나!__*"
 >
 > *([버디](../buddy/Buddy_Header.md)의 등에 악한 영들을 흘려보낸다.)* "*__그 이끌고 있는 자는 그 시중들고 있는 자와도 같이 되리라!__*"
 
-* *악한 권세들은 이미 피난처를 에워싸고 있었고,* *__악한 영들들은 이미 속죄 제물 안으로 들어가 있었다.__*
-* *도려내진 신크레티즘의 [날개](./Messengers_Header.md#wings) 위로 달래야 하는 [날개](./Messengers_Header.md#wings)가 내려오며, 피난처는 적그리스도로서 다시 태어났다.*
+* *악한 권세들은 이미 피난처를 에워싸고 있었고,* *__속죄 제물은 이미 아자젤로 다시 태어난 후였다.__*
+* *신크레티즘의 [날개](./Messengers_Header.md#wings) 대신 달래야 하는 [날개](./Messengers_Header.md#wings)가 내려오며, 피난처는 적그리스도로서 다시 태어났다.*
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** "우리는 끊임없이 추락하고 있는 것이 아닌가? 뒤로, 옆으로, 앞으로, 모든 방향으로 말이다.
 >
@@ -1428,6 +1430,27 @@
 * *누군가는... 잔을...*
 
 > **거짓되고 기만적인 신들의 시대에 거하였던 자:** *(잔을 깨뜨린다.)* "참담하구나..."
+
+---
+
+### ecce-homo
+
+> **미스 [밀키](../milky/Milky_Header.md):** "이제... 어떡하면 좋지?"
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** "**나가면 되지!**"
+
+> **마더 [밀키](../milky/Milky_Header.md):** "..."
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** "...?"
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** "뭘 꼬라봐? 저 빡대가리 새끼들이 **내 카람빗 형태의 [모노폴](../milky/Milky_Header.md#multipole) 하나 떨구고 갔잖아?**"
+
+> **미스 [밀키](../milky/Milky_Header.md):** *(호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬를 끌어안는다.)* "**위버멘쉬 이 개자식!**"
+
+* *카람빗 형태의 [모노폴](../milky/Milky_Header.md#multipole)은 목을 수복한 뒤 [사태극](../milky/Milky_Header.md#sitaegeuk) [팔괘](../buddy/Buddy_Header.md#bagua)를 향해 다가갔고, 호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬는 [연옥](./Messengers_Header.md#purgatorium)의 [날개](./Messengers_Header.md#wings)를 깨웠다.*
+* *누군가는... 잔을...*
+
+> **악마 사냥꾼:** *(잔을 깨뜨린다.)* "와, 저런 뱀 같은 놈들..."
 
 ---
 
@@ -1765,12 +1788,10 @@ LA COMMEDIA DI DANTE ALIGHIERI Inf. I, 67-72
 * **nel tempo de li dèi falsi e bugiardi (거짓되고 기만적인 신들의 시대에)**
   - [신곡](#comedy) -- "**거짓되고 기만적인 신들의 시대에**"
   - [비극](#tragedy) -- 거짓되고 기만적인 신들의 시대에 거하였던 자
-
 * **Cup of Elijah (REVELATION 이후)**  
 **Spilling the wine for the plagues (Elegy 요소)**
   - [첫 데이트](#first-date) -- 잔(제한적 인용)
   - [비극](#tragedy) -- *(잔을 깨뜨린다.)*
-
 * **REVELATION 12:9**
   - [비극](#tragedy) -- *옛 뱀*, **호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스**
 * **1 JOHN 2:18**

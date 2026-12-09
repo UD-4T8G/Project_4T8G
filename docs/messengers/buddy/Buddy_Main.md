@@ -9,9 +9,9 @@
   - *그들은 젖과 꿀이 흐르는 땅과 다름없기에 [연옥](../messengers/Messengers_Header.md#purgatorium)과 [지옥](../messengers/Messengers_Header.md#hell)을 통틀어 가장 [천국](../messengers/Messengers_Header.md#heaven)의 [사자들](../messengers/Messengers_Header.md)처럼 생겼다.*
   - *망자들이 보기에는 두려운 형상을 띠고 있기 때문에, 망자들을 달래느라 애를 먹곤 한다.*
   - *젖과 꿀은 식용으로 훌륭하기 때문에 [밀키](../milky/Milky_Header.md)가 좋아해서 가끔씩 양동이째로 받아가지만, 그들은 전혀 신경쓰지 않는다.*
-* *[성흔안](./Buddy_Header.md#stigmata-eyes)은 어깨 뒤에 2개, 머리 뒤에 2개, 철가면 앞에 2개, 철가면 뒤에 [라아자젤](./Buddy_Header.md#la'azazel) 1개로 구성되어 있다.*
-  - *그들은 [라아자젤](./Buddy_Header.md#la'azazel)을 혈육처럼 아끼고, [라아자젤](./Buddy_Header.md#la'azazel)이 자신을 위해 희생할 때마다 극도의 고통을 품고 기도한다.*
-* *[라아자젤](./Buddy_Header.md#la'azazel)은 흑색 손과 적안의 [성흔안](./Buddy_Header.md#stigmata-eyes)으로 구성되어 있다.*
+* *[성흔안](./Buddy_Header.md#stigmata-eyes)은 어깨 뒤에 2개, 머리 뒤에 2개, 철가면 앞에 2개, 철가면 뒤에 [라아자젤](./Buddy_Header.md#laazazel) 1개로 구성되어 있다.*
+  - *그들은 [라아자젤](./Buddy_Header.md#laazazel)을 혈육처럼 아끼고, [라아자젤](./Buddy_Header.md#laazazel)이 자신을 위해 희생할 때마다 극도의 고통을 품고 기도한다.*
+* *[라아자젤](./Buddy_Header.md#laazazel)은 흑색 손과 적안의 [성흔안](./Buddy_Header.md#stigmata-eyes)으로 구성되어 있다.*
   - *그들은 목숨을 걸고 버디에게 충성하며, 버디 앞에서만 경어체를 사용한다.*
   - *그들은 버디의 머리를 대신하기 때문에 해제되는 족족 버디의 머리가 분리된다.*
   - *그들은 고도의 교양이 있음에도 불구하고 실리를 따지기 때문에 평소에는 평범한 염소처럼 행동한다.*
@@ -38,22 +38,22 @@
 
 ---
 
-> **[라아자젤](./Buddy_Header.md#la'azazel):** *(버디의 로브를 씹는다.)* "메에에!"
+> **[라아자젤](./Buddy_Header.md#laazazel):** *(버디의 로브를 씹는다.)* "메에에!"
 
 ---
 
-> **[라아자젤](./Buddy_Header.md#la'azazel):** *(포도주가 된 포도청을 마신다.)* "**아아아아악!**"
+> **[라아자젤](./Buddy_Header.md#laazazel):** *(포도주가 된 포도청을 마신다.)* "**아아아아악!**"
 
 * *염소는 반추동물이기 때문에 포도주 급여 시 미생물 사멸, 알코올 중독, 반추위 과산증, 고창증 위험이 있다.*
-* *포도청 급여 시에도 미생물 사멸 위험이 있지만, [라아자젤](./Buddy_Header.md#la'azazel)은 [성흔안](./Buddy_Header.md#stigmata-eyes)으로 구성되어 있기 때문에 전혀 문제가 없다.*
+* *포도청 급여 시에도 미생물 사멸 위험이 있지만, [라아자젤](./Buddy_Header.md#laazazel)은 [성흔안](./Buddy_Header.md#stigmata-eyes)으로 구성되어 있기 때문에 전혀 문제가 없다.*
 
 ---
 
-> **[라아자젤](./Buddy_Header.md#la'azazel):** *(전장으로 뛰어든다.)* "**아아아아악!**"
+> **[라아자젤](./Buddy_Header.md#laazazel):** *(전장으로 뛰어든다.)* "**아아아아악!**"
 
 ---
 
-> **[라아자젤](./Buddy_Header.md#la'azazel):** *(버디 앞에서 혈서를 쓴다.)* "부족한 제가 해 드릴 수 있는 건 이것밖에 없군요."
+> **[라아자젤](./Buddy_Header.md#laazazel):** *(버디 앞에서 혈서를 쓴다.)* "부족한 제가 해 드릴 수 있는 건 이것밖에 없군요."
 
 ---
 
@@ -73,7 +73,7 @@
   - [심판의 화살](./Buddy_Header.md#judgment-bolt)
 * **Vediovis 조각상(카피톨리누스 언덕에서 발굴된 조각상의 손과 머리 결손)**  
 **블레셋의 다곤(Zeus Arotrios) 신전에 모셔진 언약궤(둘째 날 아침에 머리와 손목이 끊어진 다곤)**
-  - [라아자젤](./Buddy_Header.md#la'azazel)과 [성흔안](./Buddy_Header.md#stigmata-eyes) -- 손과 머리
+  - [라아자젤](./Buddy_Header.md#laazazel)과 [성흔안](./Buddy_Header.md#stigmata-eyes) -- 손과 머리
 * **십자가형**
   - [성흔안](./Buddy_Header.md#stigmata-eyes)
 * **[Project 4T8G](../../../README.md)**
@@ -129,6 +129,6 @@ Ov. Fast. 3.429–436
 **블레셋의 다곤 신전에 모셔진 언약궤(첫째 날 아침에 언약궤 앞에 엎드린 다곤)**
   - 버디 -- 무거운 성격
 * **유다 염소(독립성과 고집)**
-  - [라아자젤](./Buddy_Header.md#la'azazel) -- 실리적인 성격  
+  - [라아자젤](./Buddy_Header.md#laazazel) -- 실리적인 성격  
 * **암염소(Vediovis에게 바치는 제물)와 숫염소(Azazel에게 보내는 속죄 제물)의 서로 다른 성별**
-  - [라아자젤](./Buddy_Header.md#la'azazel) -- 중성
+  - [라아자젤](./Buddy_Header.md#laazazel) -- 중성

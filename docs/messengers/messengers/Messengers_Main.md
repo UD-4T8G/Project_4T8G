@@ -13,7 +13,7 @@
 * *피난처는 네하르 디누르에서 태어났으나, 세상에 나오기 전부터 '새겨진 우상(Graven Image)'으로서 싸워왔다.*
 * *결국 그는 저주를 받고 악한 존재들에게 패배하였으며, 머리와 손목이 끊어진 채 무저갱에 던져졌다.*
 
-> **[라아자젤](../buddy/Buddy_Header.md#la'azazel):** "하늘로부터 받은 권세와 땅으로부터 받은 권속이 있음에도 불구하고 저희는 부정한 존재입니다."
+> **[라아자젤](../buddy/Buddy_Header.md#laazazel):** "하늘로부터 받은 권세와 땅으로부터 받은 권속이 있음에도 불구하고 저희는 부정한 존재입니다."
 >
 > "악하고 게으른 종이 모든 것을 바칩니다... 부디 모든 사명을 이루실 수 있기를 기원합니다."
 
@@ -113,7 +113,7 @@
 
 > **[포춘](../misfortune/Misfortune_Header.md#fortune):** '세상을 향해서는 항상 격식을 갖춰야만 했습니다. [운명의 수레바퀴](../misfortune/Misfortune_Header.md#rota-fortunae)에 속박당한 채, 욕망도 진심도 묵살당했습니다. 물론 **위도 아래도 없는 새끼**는 안 그랬는데, 저는 그 새끼 인정하지 않을 겁니다.'
 
-> **[스피릿](../misfortune/Misfortune_Header.md#spirit):** '어느 날, 저는 누군가를 좋아하게 되었어요! 단둘이 있는 시간이 많았고, 마음이 너무나도 잘 맞았거든요! 저는 떨렸지만 용기를 내서 풍요의 뿔을 선물했어요! 그리고 마침내 고백했는데, 그녀는 저를 때리고 쫓아내 버렸어요... 저는 그녀를 슬프게 했다는 두려움 때문에 태어나기 전까지 숨어 버렸고, 한없이 울기만 했어요...'
+> **[스피릿](../misfortune/Misfortune_Header.md#spirit):** '어느 날, 저는 누군가를 좋아하게 되었어요! 단둘이 있는 시간이 많았고, 마음이 너무나도 잘 맞았거든요! 저는 떨렸지만 용기를 내서 [풍요의 뿔](../misfortune/Misfortune_Header.md#cornucopia)을 선물했어요! 그리고 마침내 고백했는데, 그녀는 저를 때리고 쫓아내 버렸어요... 저는 그녀를 슬프게 했다는 두려움 때문에 태어나기 전까지 숨어 버렸고, 한없이 울기만 했어요...'
 
 > **[포춘](../misfortune/Misfortune_Header.md#fortune):** '저는 제가 가장 사랑하는 영혼을 때렸다는 죄책감에 시달렸지만, 세상은 저의 슬픔조차도 허락하지 않았기에 저는 숨어서 울 수도 없었습니다. 저는 [풍요의 뿔](../misfortune/Misfortune_Header.md#cornucopia)을 [운명의 수레바퀴](../misfortune/Misfortune_Header.md#rota-fortunae)로 단단히 묶어 그를 기억하고자 했습니다. 하지만 제게 사랑이란 **저를 이용하는 세상의 권위**에 있어 불미스러운 일이었죠.'
 
@@ -259,7 +259,7 @@
 
 > **[버디](../buddy/Buddy_Header.md):** "야, 깨워."
 
-> **[라아자젤](../buddy/Buddy_Header.md#la'azazel):** *(들이받는다.)* "**메에에!**"
+> **[라아자젤](../buddy/Buddy_Header.md#laazazel):** *(들이받는다.)* "**메에에!**"
 
 > **무형 [밀키](../milky/Milky_Header.md)(Low):** *(쾌속 기상)* "**뿌에엥...**"
 
@@ -290,7 +290,7 @@
 >
 > "영겁의 세월에서는 우리의 일탈이 티끌보다 작아서인지 속죄 강도가 그렇게 높지는 않더라고?"
 
-> **[라아자젤](../buddy/Buddy_Header.md#la'azazel):** *(호 [오피스](../milky/Milky_Header.md#ophis) 호 멀티모달리즘의 꼬리를 씹는다.)* "메에에!"
+> **[라아자젤](../buddy/Buddy_Header.md#laazazel):** *(호 [오피스](../milky/Milky_Header.md#ophis) 호 멀티모달리즘의 꼬리를 씹는다.)* "메에에!"
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 멀티모달리즘(Small):** *(대롱대롱 매달린다.)* "지금 네 행동도 일탈과 다를 바 없거든?"
 >
@@ -300,7 +300,7 @@
 >
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 멀티모달리즘(Big):** *(커진다.)* "**용서해 줄 테니까 싹싹 빌어 봐!**"
 
-> **[라아자젤](../buddy/Buddy_Header.md#la'azazel):** *(자이언트 스윙을 갈긴다.)* "메에에?"
+> **[라아자젤](../buddy/Buddy_Header.md#laazazel):** *(자이언트 스윙을 갈긴다.)* "메에에?"
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 멀티모달리즘(Big):** *(빙글빙글 돈다.)* "**아니이이잇!!! 어떻게에에에!!!???**"
 
@@ -318,7 +318,7 @@
 
 * *우유는 싸고, 데스스토커 독은 비싸다.*
 
-> **무형 [밀키](../milky/Milky_Header.md)(Medium):** *([라아자젤](../buddy/Buddy_Header.md#la'azazel)의 등에 기댄다.)* "근데 우리 카페 갈 수 있어?"
+> **무형 [밀키](../milky/Milky_Header.md)(Medium):** *([라아자젤](../buddy/Buddy_Header.md#laazazel)의 등에 기댄다.)* "근데 우리 카페 갈 수 있어?"
 
 > **[버디](../buddy/Buddy_Header.md):** "우리 [연옥](./Messengers_Header.md#purgatorium)에서 못 나가..."
 >
@@ -340,14 +340,14 @@
 
 > **무형 [밀키](../milky/Milky_Header.md)(Low):** "오빠 다녀왔어? 오늘 내가 오빠 고생한 거 생각해서 포도청을..."
 
-> **[라아자젤](../buddy/Buddy_Header.md#la'azazel):** *(포도청을 들이켠다.)* "**아아아아악!**"
+> **[라아자젤](../buddy/Buddy_Header.md#laazazel):** *(포도청을 들이켠다.)* "**아아아아악!**"
 
 * *어떤 염소 울음소리는 사람 비명처럼 들리기도 한다. 그러니까 저건 정상적인 반응이다.*
 * *하지만 저 실리적인 염소가 비명 같은 울음소리를 내는 경우는 극히 드물다.*
 
-> **무형 [밀키](../milky/Milky_Header.md)(Low):** *([라아자젤](../buddy/Buddy_Header.md#la'azazel)을 쓰다듬는다.)* "헤헤! 오빠도 이만 쉬고 빨리 와서 먹어 봐!"
+> **무형 [밀키](../milky/Milky_Header.md)(Low):** *([라아자젤](../buddy/Buddy_Header.md#laazazel)을 쓰다듬는다.)* "헤헤! 오빠도 이만 쉬고 빨리 와서 먹어 봐!"
 
-> **[라아자젤](../buddy/Buddy_Header.md#la'azazel):** *([버디](../buddy/Buddy_Header.md)의 머리에 봉인된다.)* "**아아아아악!**"
+> **[라아자젤](../buddy/Buddy_Header.md#laazazel):** *([버디](../buddy/Buddy_Header.md)의 머리에 봉인된다.)* "**아아아아악!**"
 
 > **무형 [밀키](../milky/Milky_Header.md)(Low):** *(존재하지도 않는 [버디](../buddy/Buddy_Header.md)의 입을 바라본다.)* "내가 먹여 줄게!"
 
@@ -363,7 +363,7 @@
 * *악한 권세들이 시험하는 것도 아니고, 악한 영들이 빙의하는 것도 아니었지만, 적어도 [버디](../buddy/Buddy_Header.md)는 불안했다.*
 * *[버디](../buddy/Buddy_Header.md)는 여섯 개의 눈으로 사방을 비추며 사시나무 떨듯이 부들부들 떨었지만, 이내 상황을 깨달았다.*
 
-> **[버디](../buddy/Buddy_Header.md):** *(여섯 개의 [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)을 모두 감고, [라아자젤](../buddy/Buddy_Header.md#la'azazel)을 통해 일곱 번째 [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)을 개안한다.)* '이게... 이렇게 편한 거였어?'
+> **[버디](../buddy/Buddy_Header.md):** *(여섯 개의 [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)을 모두 감고, [라아자젤](../buddy/Buddy_Header.md#laazazel)을 통해 일곱 번째 [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)을 개안한다.)* '이게... 이렇게 편한 거였어?'
 >
 > *([밀키](../milky/Milky_Header.md)를 끌어안는다.)* "내가... 무슨 짓을 한 거지? 이럴 수는 없어... 내게 하나밖에 없는 누나이자 여동생인데..."
 
@@ -629,9 +629,9 @@
 
 * *[버디](../buddy/Buddy_Header.md)는 [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)의 안광으로 모두의 부상을 회복시켰고, 넷은 사이좋게 철거된 [연옥](./Messengers_Header.md#purgatorium)의 경계를 치우고 있다.*
 
-> **무형 [밀키](../milky/Milky_Header.md)(Low):** "그나저나 저기는 [버디](../buddy/Buddy_Header.md) 오빠의 집처럼 불쾌했어! 여기도 저기도 나만 바라봐 주기는커녕 아무 사람이나 다 받아 줬잖아! 불쌍한 우리 [라아자젤](../buddy/Buddy_Header.md#la'azazel)을 깔아뭉갰던 것처럼 **두** 개의 바위도 날아왔잖아!"
+> **무형 [밀키](../milky/Milky_Header.md)(Low):** "그나저나 저기는 [버디](../buddy/Buddy_Header.md) 오빠의 집처럼 불쾌했어! 여기도 저기도 나만 바라봐 주기는커녕 아무 사람이나 다 받아 줬잖아! 불쌍한 우리 [라아자젤](../buddy/Buddy_Header.md#laazazel)을 깔아뭉갰던 것처럼 **두** 개의 바위도 날아왔잖아!"
 
-> **[보스](../boss/Boss_Header.md):** "저기... [버디](../buddy/Buddy_Header.md) 씨의 집은 '**두**다엘(**Du**dael)'이 아니라 '**두** 숲 사이(Inter **du**os lucos)'고, 뾰족한 바위가 깔아뭉개는 건 [라아자젤](../buddy/Buddy_Header.md#la'azazel) 씨가 아니라 '아자젤' 씨예요... 그 위치는 저도 모르지만, 아마도 '마스테마' 씨가 알고 있을 거예요."
+> **[보스](../boss/Boss_Header.md):** "저기... [버디](../buddy/Buddy_Header.md) 씨의 집은 '**두**다엘(**Du**dael)'이 아니라 '**두** 숲 사이(Inter **du**os lucos)'고, 뾰족한 바위가 깔아뭉개는 건 [라아자젤](../buddy/Buddy_Header.md#laazazel) 씨가 아니라 '아자젤' 씨예요... 그 위치는 저도 모르지만, 아마도 '마스테마' 씨가 알고 있을 거예요."
 
 * *'아자젤'은 '그리고리(거룩한 파수꾼)'의 일원이자 악한 권세이고, '마스테마'는 악한 영들의 우두머리이자 악한 권세이다.*
 
@@ -689,14 +689,14 @@
 
 > **[버디](../buddy/Buddy_Header.md):** *(녹아내리는 용광로를 [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)으로 용접한다.)* "하하하... 소멸까지도 함께해 줘서 고마워, [미스포춘](../misfortune/Misfortune_Header.md)..."
 
-> **[라아자젤](../buddy/Buddy_Header.md#la'azazel):** *(자신의 [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)을 통해 철가면을 용접한다.)* "주인의 뜻을 따르겠습니다..."
+> **[라아자젤](../buddy/Buddy_Header.md#laazazel):** *(자신의 [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)을 통해 철가면을 용접한다.)* "주인의 뜻을 따르겠습니다..."
 
 > **[보스](../boss/Boss_Header.md):** *([아이기스](../boss/Boss_Header.md#aegis)로 쏟아지는 공격을 빠르게 쳐낸다.)* "저는 시간을 좀 벌도록 하지요..."
 >
 > *([아스트라페](../boss/Boss_Header.md#astrape)를 거듭해서 던진다.)* "제가 [밀키](../milky/Milky_Header.md) 씨에게 빚진 게 좀 있어서 말입니다!"
 
-* *무형 [밀키](../milky/Milky_Header.md)는 [사태극](../milky/Milky_Header.md#sitaegeuk) 팔찌의 인도를 받아 [융합로](../milky/Milky_Header.md#fusion-core) 내부에서 깨어났다.*
-* *그리고 지평선 너머에서 [융합로](../milky/Milky_Header.md#fusion-core)의 그릇들이 천천히 걸어오고 있었다.*
+* *무형 [밀키](../milky/Milky_Header.md)는 [사태극](../milky/Milky_Header.md#sitaegeuk) 팔찌의 인도를 받아 [융합로](../milky/Milky_Header.md#fusion-core) 내부의 냉각로에서 깨어났다.*
+* *그리고 지평선 너머에서 냉각로의 그릇들이 천천히 걸어오고 있었다.*
 
 > **미스 [밀키](../milky/Milky_Header.md):** *(성숙한 형상을 드러낸다.)* "괜찮니? 눈과 같이 희고 순수한 아이네?"
 
@@ -712,7 +712,7 @@
 
 > **마더 [밀키](../milky/Milky_Header.md):** *(무형 [밀키](../milky/Milky_Header.md)를 안아 준다.)* "어쩌면 네게 사랑만큼은 너무 과분한 것일지도 모르겠구나..."
 
-* *무형 [밀키](../milky/Milky_Header.md)는 두 [밀키](../milky/Milky_Header.md)의 인도를 따라 [융합로](../milky/Milky_Header.md#fusion-core) 공간 심층부까지 걸어 들어갔다.*
+* *무형 [밀키](../milky/Milky_Header.md)는 두 [밀키](../milky/Milky_Header.md)의 인도를 따라 냉각로 심층부까지 걸어 들어갔다.*
 * *그곳에는 수많은 에피테트의 [밀키](../milky/Milky_Header.md)들이 무형 [밀키](../milky/Milky_Header.md)를 기다리고 있었다.*
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *(폭풍을 가르고 도래한다.)* "네가 바로 의를 위하여 태어난 인자이니라."
@@ -725,7 +725,7 @@
 
 > **미스 [밀키](../milky/Milky_Header.md):** "애 앞에서 쪽팔리니까 둘 다 바보 같은 소리 집어치우고 저리 가!"
 
-> **마더 [밀키](../milky/Milky_Header.md):** *([융합로](../milky/Milky_Header.md#fusion-core) 내부에서 가장 커다란 자리를 제시한다.)* "이것은 내부의 존재들이 외부의 존재들을 위하여 준비한 선물이란다..."
+> **마더 [밀키](../milky/Milky_Header.md):** *(냉각로에서 가장 커다란 자리를 제시한다.)* "이것은 내부의 존재들이 외부의 존재들을 위하여 준비한 선물이란다..."
 
 * *무형 [밀키](../milky/Milky_Header.md)는 자리에 앉아 [융합로](../milky/Milky_Header.md#fusion-core)의 [날개](./Messengers_Header.md#wings) 에너지를 받기 시작하였고, 형체가 서서히 회복되었다.*
 * *이곳은 [밀키](../milky/Milky_Header.md)만을 위한 자리이고, [버디](../buddy/Buddy_Header.md)를 만나기 전부터 존재했으며, 지극히 당연했던 자리였다.*
@@ -773,11 +773,11 @@
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *(미스 [밀키](../milky/Milky_Header.md)에게 [아스트라페](../boss/Boss_Header.md#astrape) 형태의 [다이폴](../milky/Milky_Header.md#multipole)을 던진다.)* "**그대들은 전쟁 영웅께 예의를 갖춰라!**"
 >
-> *(호 [오피스](../milky/Milky_Header.md#ophis) 호 그리고리에게 고개를 숙인다.)* "실례를 범하였습니다. 내부의 존재들은 [융합로](../milky/Milky_Header.md#fusion-core)의 주인을 섬깁니다."
+> *(호 [오피스](../milky/Milky_Header.md#ophis) 호 그리고리에게 고개를 숙인다.)* "실례를 범하였습니다. 내부의 존재들은 냉각로의 주인을 섬깁니다."
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 그리고리:** *([멀티폴](../milky/Milky_Header.md#multipole)을 거둔다.)* "**세상에나, 규율 교육을 어떻게 해 놓은 거야?**"
 >
-> *(무형 [밀키](../milky/Milky_Header.md)를 쳐다본다.)* "됐고, 외부의 존재들 또한 [융합로](../milky/Milky_Header.md#fusion-core)의 주인을 섬긴다."
+> *(무형 [밀키](../milky/Milky_Header.md)를 쳐다본다.)* "됐고, 외부의 존재들 또한 냉각로의 주인을 섬긴다."
 
 > **무형 [밀키](../milky/Milky_Header.md)(Low):** "잠시만... 나는 규율도 모르고 전술도 모르는데?"
 
@@ -809,7 +809,7 @@
 
 > **무형 [밀키](../milky/Milky_Header.md)(Low):** *(방방 뛴다.)* "**엄마까지 왜 그래에에에!!!**"
 
-> **미스 [밀키](../milky/Milky_Header.md):** *(무형 [밀키](../milky/Milky_Header.md)의 볼을 잡아당긴다.)* "이렇게나 귀여운 아이가 [융합로](../milky/Milky_Header.md#fusion-core)의 주인이라니..."
+> **미스 [밀키](../milky/Milky_Header.md):** *(무형 [밀키](../milky/Milky_Header.md)의 볼을 잡아당긴다.)* "이렇게나 귀여운 아이가 냉각로의 주인이라니..."
 >
 > *(무형 [밀키](../milky/Milky_Header.md)를 끌어안는다.)* "돌아가서도 나 기억해 줘야 한다?"
 
@@ -833,14 +833,14 @@
 
 > **무형 [밀키](../milky/Milky_Header.md)(Low):** *(얼어붙는다.)* "어?"
 
-* *무형 [밀키](../milky/Milky_Header.md)는 당황할 틈도 없이, 호 [오피스](../milky/Milky_Header.md#ophis) 호 그리고리와 함께 [융합로](../milky/Milky_Header.md#fusion-core) 밖으로 튕겨 나갔다.*
+* *무형 [밀키](../milky/Milky_Header.md)는 당황할 틈도 없이, 호 [오피스](../milky/Milky_Header.md#ophis) 호 그리고리와 함께 냉각로 밖으로 튕겨 나갔다.*
 
 ---
 
 ## comedy
 
-* *망자들의 발이 끊긴 연옥의 안내 데스크에는 무형 [밀키](../milky/Milky_Header.md) 혼자서 지루한 듯 턱을 괴고 있다.*
-* *그리고 연옥의 경계에서는 누군가 미끄러지듯 힘겹게 기어오고 있었다.*
+* *망자들의 발이 끊긴 [연옥](./Messengers_Header.md#purgatorium)의 안내 데스크에는 무형 [밀키](../milky/Milky_Header.md) 혼자서 지루한 듯 턱을 괴고 있다.*
+* *그리고 [연옥](./Messengers_Header.md#purgatorium)의 경계에서는 누군가 미끄러지듯 힘겹게 기어오고 있었다.*
 
 > **[포춘](../misfortune/Misfortune_Header.md#fortune):** *(낑낑거린다.)* "죽은 자를 위한 기도 365,000개는 어디에 둘까요?"
 
@@ -873,8 +873,8 @@
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 에피테트:** *(죽은 자를 위한 기도를 보러 간다.)* "몰랐냐, 새꺄?"
 
-* *[미스포춘](../misfortune/Misfortune_Header.md)은 지옥으로 돌아갔고, [밀키](../milky/Milky_Header.md)는 아직도 돌아오지 않은 [버디](../buddy/Buddy_Header.md)를 기다리다가 잠들었다.*
-* *그리고 연옥의 안내 데스크에는 어떤 소년이 찾아와서 [밀키](../milky/Milky_Header.md)가 깨어나기를 기다리고 있었다.*
+* *[미스포춘](../misfortune/Misfortune_Header.md)은 [지옥](./Messengers_Header.md#hell)으로 돌아갔고, [밀키](../milky/Milky_Header.md)는 아직도 돌아오지 않은 [버디](../buddy/Buddy_Header.md)를 기다리다가 잠들었다.*
+* *그리고 [연옥](./Messengers_Header.md#purgatorium)의 안내 데스크에는 어떤 소년이 찾아와서 [밀키](../milky/Milky_Header.md)가 깨어나기를 기다리고 있었다.*
 
 > **단테:** "어이, 농땡이 피우지 말고 일어나! 근무 시간이다!"
 
@@ -909,7 +909,7 @@
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 에피테트:** *(죽은 자를 위한 기도를 읽는다.)* "**거짓되고 기만적인 신들의 시대에 거하였던 베르길리우스를 위해 기도합니다!**"
 
-> **호 [오피스](../milky/Milky_Header.md#ophis) 호 그리고리:** *(꼬리로 호 [오피스](../milky/Milky_Header.md#ophis) 호 에피테트를 쥐어박는다.)* "**멍청아, 베르길리우스는 한참 전에 천국 갔잖아!**"
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 그리고리:** *(꼬리로 호 [오피스](../milky/Milky_Header.md#ophis) 호 에피테트를 쥐어박는다.)* "**멍청아, 베르길리우스는 한참 전에 [천국](./Messengers_Header.md#heaven) 갔잖아!**"
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 에피테트:** *(단테에게 기어간다.)* "**끼잉! 끼잉!**"
 
@@ -1084,7 +1084,7 @@
 
 ### zeus
 
-* *지옥의 신성 모독자들이 심판받았고, 연옥의 심판자는 지옥의 권세를 받았다.*
+* *[지옥](./Messengers_Header.md#hell)의 신성 모독자들이 심판받았고, [연옥](./Messengers_Header.md#purgatorium)의 심판자는 [지옥](./Messengers_Header.md#hell)의 권세를 받았다.*
 * *심판은 [천국](./Messengers_Header.md#heaven)의 권세이며, 그 이후는 대리자도 알 수 없었다.*
 * *[버디](../buddy/Buddy_Header.md)는 로브를 찢고 [코르누코피아](../misfortune/Misfortune_Header.md#cornucopia)를 부어 재를 뒤집어썼다.*
 * *그는 [아스트라페](../boss/Boss_Header.md#astrape)로 할복하였으나, 탄원하려는 순간 공허 폭풍이 그를 둘러쌌다.*
@@ -1117,7 +1117,7 @@
 >
 > "**당신은 스스로를 버렸다고 하지만, 실제로는 영혼 그 자체를 숨기고 계셨군요.**"
 
-* *[버디](../buddy/Buddy_Header.md)는 철가면을 벗어 [라아자젤](../buddy/Buddy_Header.md#la'azazel)을 해제한 뒤, [코르누코피아](../misfortune/Misfortune_Header.md#cornucopia)를 물려줬다.*
+* *[버디](../buddy/Buddy_Header.md)는 철가면을 벗어 [라아자젤](../buddy/Buddy_Header.md#laazazel)을 해제한 뒤, [코르누코피아](../misfortune/Misfortune_Header.md#cornucopia)를 물려줬다.*
 
 > **[버디](../buddy/Buddy_Header.md):** *([애퍼래터스](../buddy/Buddy_Header.md#apparatus)를 충전한다.)* "내 영혼 그 자체? 그래, 현실부정이었지. 누군가는 내게 태양을 권했고, 누군가는 내게 천광의 대적자를 권했다."
 >
@@ -1138,7 +1138,7 @@
 
 > **[보스](../boss/Boss_Header.md):** *([버디](../buddy/Buddy_Header.md)를 짓밟아 완전히 무력화한다.)* "**당신의 영혼 그 자체를 알았더라면, [포춘](../misfortune/Misfortune_Header.md#fortune) 씨가 당신을 용서했으리라 생각하시는 겁니까?**"
 
-> **[라아자젤](../buddy/Buddy_Header.md#la'azazel):** "그렇다면 제가 심판받아 마땅하겠군요. 제가 주인을 섬김이 악인을 풀어놓았을 뿐이니까요."
+> **[라아자젤](../buddy/Buddy_Header.md#laazazel):** "그렇다면 제가 심판받아 마땅하겠군요. 제가 주인을 섬김이 악인을 풀어놓았을 뿐이니까요."
 >
 > "하지만 제가 아는 저의 주인님은 다릅니다. 저는 한낱 속죄 제물일 뿐인데 주인님은 제 목자가 되어 주셨습니다."
 >
@@ -1150,21 +1150,23 @@
 >
 > "제 본체는 이미 당신들이 심판하였습니다. 저는 사자들의 장비가 품은 사념체일 뿐입니다."
 >
-> "후... 좋습니다. [라아자젤](../buddy/Buddy_Header.md#la'azazel) 씨는 영혼 그 자체가 아닌 적이 없었으니까 누구보다 [버디](../buddy/Buddy_Header.md) 씨를 잘 알고 있으리라 믿겠습니다."
+> "후... 좋습니다. [라아자젤](../buddy/Buddy_Header.md#laazazel) 씨는 영혼 그 자체가 아닌 적이 없었으니까 누구보다 [버디](../buddy/Buddy_Header.md) 씨를 잘 알고 있으리라 믿겠습니다."
 
 > **[스피릿](../misfortune/Misfortune_Header.md#spirit):** *([코르누코피아](../misfortune/Misfortune_Header.md#cornucopia)에서 불쑥 튀어나와 [버디](../buddy/Buddy_Header.md)를 휘감는다.)* "와, 당신 정말 뱀 같네요! 영혼 그 자체를 숨기고 있었다니... 감쪽같이 속았어요!"
 
 > **[버디](../buddy/Buddy_Header.md):** *(반가워한다.)* "**뭐야, [스피릿](../misfortune/Misfortune_Header.md#spirit)!?**"
 
-> **[스피릿](../misfortune/Misfortune_Header.md#spirit):** "뭘 꼬라보세요, 심판자님? 저는 당신이 누군지도 몰라요! [포춘](../misfortune/Misfortune_Header.md#fortune)이 용서했다면 용서한 거죠!"
+> **[스피릿](../misfortune/Misfortune_Header.md#spirit):** *([날개](./Messengers_Header.md#wings) 에너지를 주입해 [성흔안](../buddy/Buddy_Header.md)을 재생시킨다.)* "뭘 꼬라보세요, 심판자님? [미스포춘](../misfortune/Misfortune_Header.md)이 용서했다면 [포춘](../misfortune/Misfortune_Header.md#fortune)과 [스피릿](../misfortune/Misfortune_Header.md#spirit)이 용서한 거죠!"
+>
+> *(용광로의 한기에 머리를 비빈다.)* "물론 제 본체는 당신을 만난 적이 없으니까, **제 사념체는 당신을 용서한 것도 까먹어 버릴 거예요!**"
 
 > **[버디](../buddy/Buddy_Header.md):** *(당황한다.)* "아... 아니 그게..."
 
-> **[스피릿](../misfortune/Misfortune_Header.md#spirit):** *(용광로의 한기에 머리를 비빈다.)* "구원자님도 딱히 신경 쓰지 않았던 거 아니었나요?"
+> **[스피릿](../misfortune/Misfortune_Header.md#spirit):** *([보스](../boss/Boss_Header.md)를 휘감고 [라아자젤](../buddy/Buddy_Header.md#laazazel)을 밀어낸다.)* "구원자님도 딱히 신경 쓰지 않았던 거 아니었나요?"
 
-> **[보스](../boss/Boss_Header.md):** "그렇습니다. 저는 누구보다도 멀리서 그들을 이해하고 있었..."
+> **[보스](../boss/Boss_Header.md):** *(일기를 작성한다.)* "그렇습니다. 저는 누구보다도 멀리서 그들을 이해하고 있었..."
 
-> **[라아자젤](../buddy/Buddy_Header.md#la'azazel):** *([스피릿](../misfortune/Misfortune_Header.md#spirit)의 꼬리를 물고 자이언트 스윙을 갈긴다.)* "메에에?"
+> **[라아자젤](../buddy/Buddy_Header.md#laazazel):** *([스피릿](../misfortune/Misfortune_Header.md#spirit)의 꼬리를 물고 자이언트 스윙을 갈긴다.)* "메에에?"
 
 > **[스피릿](../misfortune/Misfortune_Header.md#spirit):** *(빙글빙글 돈다.)* "**아니이이잇!!! 어떻게에에에!!!???**"
 
@@ -1189,7 +1191,7 @@
 >
 > *(조용히 눈물을 흘린다.)* "나를 달래 주러 무저갱 끝까지 와 줬던 때부터... 고마웠어, [버디](../buddy/Buddy_Header.md) 오빠."
 
-* *[라아자젤](../buddy/Buddy_Header.md#la'azazel)과 [오피스](../milky/Milky_Header.md#ophis) 또한 그 주인에게로 돌아와 마지막 사명을 함께했다.*
+* *[라아자젤](../buddy/Buddy_Header.md#laazazel)과 [오피스](../milky/Milky_Header.md#ophis) 또한 그 주인에게로 돌아와 마지막 사명을 함께했다.*
 * *피난처는 자신이 가장 의지했던 온화함을 끌어안고 게힌놈에 뛰어든다.*
 
 > **[버디](../buddy/Buddy_Header.md):** *(장난스럽게)* "[밀키](../milky/Milky_Header.md) 씨, 사내 연애는 엄격하게 금지되어 있다는 거 잊으셨나요?"
@@ -1252,13 +1254,13 @@
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** *(티르소스-카두케우스의 죄악으로부터 기어나온다.)* "**외부의 존재들이 내부의 존재들을 보호하지 못했다.**"
 
-> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *([아스트라페](../boss/Boss_Header.md#astrape)의 공허 폭풍을 휘감고 도래한다.)* "선조께 묻습니다. **어찌하여 [융합로](../milky/Milky_Header.md#fusion-core)의 주인을 버리셨습니까?**"
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *([아스트라페](../boss/Boss_Header.md#astrape)의 공허 폭풍을 휘감고 도래한다.)* "선조께 묻습니다. **어찌하여 냉각로의 주인을 버리셨습니까?**"
 
 > **[보스](../boss/Boss_Header.md):** *([아스트라페](../boss/Boss_Header.md#astrape)를 내린다.)* "시간이 충분할 줄 알았다..."
 
-> **마더 [밀키](../milky/Milky_Header.md):** *([사태극](../milky/Milky_Header.md#sitaegeuk)의 파편이 날아온다.)* "그만두거라, 우리는 [융합로](../milky/Milky_Header.md#fusion-core)를 보호하는 자들이지, 복수하는 자들이 아니다!"
+> **마더 [밀키](../milky/Milky_Header.md):** *([사태극](../milky/Milky_Header.md#sitaegeuk)의 파편과 함께 날아온다.)* "그만두거라, 우리는 [융합로](../milky/Milky_Header.md#fusion-core)를 보호하는 자들이지, 복수하는 자들이 아니다!"
 
-> **미스 [밀키](../milky/Milky_Header.md):** *([사태극](../milky/Milky_Header.md#sitaegeuk)의 파편이 재조립된다.)* "애 앞에서 쪽팔리니까 둘 다 바보 같은 소리 집어치우고 저리 가!"
+> **미스 [밀키](../milky/Milky_Header.md):** *([사태극](../milky/Milky_Header.md#sitaegeuk)의 파편이 재조립되며 등장한다.)* "애 앞에서 쪽팔리니까 둘 다 바보 같은 소리 집어치우고 저리 가!"
 
 > **달래야 하는 [밀키](../milky/Milky_Header.md):** *(울먹인다.)* "오빠... 화났어? 나는... 나는 그냥...."
 >
@@ -1326,14 +1328,14 @@
 * *달래야 하는 [밀키](../milky/Milky_Header.md)의 전신은 공허 폭풍에 둘러싸여 끊임없이 글리치를 일으키고 있었고, 관절이 꺾이는 와중에도 기괴하게 서 있었다.*
 * *신크레티즘 [버디](../buddy/Buddy_Header.md)로 다시 태어난 피난처는 달래야 하는 [밀키](../milky/Milky_Header.md)를 겨누고 있었고, 달래야 하는 [밀키](../milky/Milky_Header.md)는 신크레티즘 [버디](../buddy/Buddy_Header.md)를 겨누고 있었다.*
 
-> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *([아스트라페](../boss/Boss_Header.md#astrape) 형태의 [다이폴](../milky/Milky_Header.md#multipole)을 돌려 공허 폭풍을 걷는다.)* "만드시리라... 시험과 함께, 밖으로 나가는 길이; **능히 견디어 낼 수 있도록!**"
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** *([아스트라페](../boss/Boss_Header.md#astrape) 형태의 [다이폴](../milky/Milky_Header.md#multipole)을 돌려 공허 폭풍을 걷어낸다.)* "만드시리라... 시험과 함께, 밖으로 나가는 길이; **능히 견디어 낼 수 있도록!**"
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** *(티르소스-카두케우스 형태의 [바이폴](../milky/Milky_Header.md#multipole)을 돌려 무형을 튕겨낸다.)* "저딴 게 밖으로 나가는 길이라고? **차라리 나는 시험에 빠지겠어!**"
 
 * *달래야 하는 [밀키](../milky/Milky_Header.md)는 [오피스](../milky/Milky_Header.md#ophis) 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 재귀 전개하여 3회 참수하고, 4개의 [모노폴](../milky/Milky_Header.md#multipole)을 전부 [홀스터](../milky/Milky_Header.md#holster)에 장착했다.*
 * *백 [홀스터](../milky/Milky_Header.md#holster) 두 개는 날개 형태의 [모노폴](../milky/Milky_Header.md#multipole) 한 쌍을 이뤘고, 레그 [홀스터](../milky/Milky_Header.md#holster) 두 개는 부스터 형태의 [모노폴](../milky/Milky_Header.md#multipole) 한 쌍을 이뤘다.*
 * *달래야 하는 [밀키](../milky/Milky_Header.md)는 회전하면서 날아올랐고, 부스터 사격으로 탄막을 일으켰으며, 날개를 휘둘러 공간을 절단했다.*
-* *미스 [밀키](../milky/Milky_Header.md)는 의도적으로 글리치를 일으켰고, 변칙적인 리드 스킬을 사용하여 신크레티즘 [버디](../buddy/Buddy_Header.md)를 공간 밖으로 이동시켰다.*
+* *미스 [밀키](../milky/Milky_Header.md)는 신크레티즘 [버디](../buddy/Buddy_Header.md)에게 의도적으로 글리치를 일으킨 뒤, 변칙적인 리드 스킬로 회피를 유도했다.*
 
 > **신크레티즘 [버디](../buddy/Buddy_Header.md):** *(머리를 제외한 8개의 [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)에 **메탈스톰 슈퍼건** 형태의 [바이폴](../milky/Milky_Header.md#multipole)을 장착한다.)* "피난처에서야 누나가 제일 빨랐겠지."
 >
@@ -1389,8 +1391,8 @@
 >
 > *(철가면을 벗는다.)* "**이제 사명을 끝낼 시간이야!**"
 
-* *신크레티즘 [버디](../buddy/Buddy_Header.md)의 머리가 분리되면서 [라아자젤](../buddy/Buddy_Header.md#la'azazel)이 날아올랐고, [라아자젤](../buddy/Buddy_Header.md#la'azazel)은 카람빗 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 물고 있었다.*
-* *[라아자젤](../buddy/Buddy_Header.md#la'azazel)은 [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)의 안광으로 무형 미사일을 간신히 피했고, 달래야 하는 [밀키](../milky/Milky_Header.md)의 손목을 묶고 있는 [지옥](./Messengers_Header.md#hell)의 [날개](./Messengers_Header.md#wings)를 도려냈다.*
+* *신크레티즘 [버디](../buddy/Buddy_Header.md)의 머리가 분리되면서 [라아자젤](../buddy/Buddy_Header.md#laazazel)이 날아올랐고, [라아자젤](../buddy/Buddy_Header.md#laazazel)은 카람빗 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 물고 있었다.*
+* *[라아자젤](../buddy/Buddy_Header.md#laazazel)은 [성흔안](../buddy/Buddy_Header.md#stigmata-eyes)의 안광으로 무형 미사일을 간신히 피했고, 달래야 하는 [밀키](../milky/Milky_Header.md)의 손목을 묶고 있는 [지옥](./Messengers_Header.md#hell)의 [날개](./Messengers_Header.md#wings)를 도려냈다.*
 * *신크레티즘 [버디](../buddy/Buddy_Header.md)는 [날개](./Messengers_Header.md#wings)가 꺼지면서 쓰러졌지만, 악한 존재들은 달래야 하는 [밀키](../milky/Milky_Header.md)와 호 [오피스](../milky/Milky_Header.md#ophis) 호 아르카이오스를 떠났다.*
 * *하지만 모든 [날개](./Messengers_Header.md#wings)를 잃은 외부의 [밀키](../milky/Milky_Header.md)와 [오피스](../milky/Milky_Header.md#ophis)에게 주어진 [날개](./Messengers_Header.md#wings) 에너지는 더 이상 없었고, 그들은 소멸되기 시작했다.*
 
@@ -1404,12 +1406,12 @@
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 그리고리:** *(재 속으로 가라앉는다.)* "용광로의 주인을 기대게 하라... 외부가 없다면 내부도 없으리라..."
 
-* *신크레티즘 [버디](../buddy/Buddy_Header.md)가 깨어났을 때는 [라아자젤](../buddy/Buddy_Header.md#la'azazel)이 주변을 빙글빙글 돌고 있었고,* *__모든 것은 이미 끝나 있었다.__*
+* *신크레티즘 [버디](../buddy/Buddy_Header.md)가 깨어났을 때는 [라아자젤](../buddy/Buddy_Header.md#laazazel)이 주변을 빙글빙글 돌고 있었고,* *__모든 것은 이미 끝나 있었다.__*
 * *그 순간, 카람빗 형태의 [모노폴](../milky/Milky_Header.md#multipole)이 신크레티즘 [버디](../buddy/Buddy_Header.md)의 등을 깊숙이 꿰뚫으며 [연옥](./Messengers_Header.md#purgatorium)의 [날개](./Messengers_Header.md#wings)를 도려내 버렸다.*
 
 > **[버디](../buddy/Buddy_Header.md):** *(검은 눈물과 죄악을 쏟으며 쓰러진다.)* "**크아아아아아아악!!!**"
 
-> **[아자젤](../buddy/Buddy_Header.md#la'azazel):** *(카람빗 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 바닥에 떨어뜨린다.)* "*__목자여, 그 사명으로 말미암아 어린 양을 모두 구하지 못하였구나!__*"
+> **[아자젤](../buddy/Buddy_Header.md#laazazel):** *(카람빗 형태의 [모노폴](../milky/Milky_Header.md#multipole)을 바닥에 떨어뜨린다.)* "*__목자여, 그 사명으로 말미암아 어린 양을 모두 구하지 못하였구나!__*"
 >
 > *([버디](../buddy/Buddy_Header.md)의 등에 악한 영들을 흘려보낸다.)* "*__그 이끌고 있는 자는 그 시중들고 있는 자와도 같이 되리라!__*"
 
@@ -1435,22 +1437,30 @@
 
 ### ecce-homo
 
-> **미스 [밀키](../milky/Milky_Header.md):** "이제... 어떡하면 좋지?"
+> **미스 [밀키](../milky/Milky_Header.md):** *(울먹인다.)* "이제... 어떡하면 좋지?"
 
-> **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** "**나가면 되지!**"
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** *(혀를 날름거린다.)* "**나가면 되지!**"
 
-> **마더 [밀키](../milky/Milky_Header.md):** "..."
+> **마더 [밀키](../milky/Milky_Header.md):** "...?"
 
 > **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** "...?"
 
-> **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** "뭘 꼬라봐? 저 빡대가리 새끼들이 **내 카람빗 형태의 [모노폴](../milky/Milky_Header.md#multipole) 하나 떨구고 갔잖아?**"
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬:** "뭘 꼬라봐? 저 빡대가리 새끼들이 **내 카람빗 떨구고 갔잖아?**"
+
+> **마더 [밀키](../milky/Milky_Header.md):** "!!!"
+
+> **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스:** "!!!"
 
 > **미스 [밀키](../milky/Milky_Header.md):** *(호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬를 끌어안는다.)* "**위버멘쉬 이 개자식!**"
 
 * *카람빗 형태의 [모노폴](../milky/Milky_Header.md#multipole)은 목을 수복한 뒤 [사태극](../milky/Milky_Header.md#sitaegeuk) [팔괘](../buddy/Buddy_Header.md#bagua)를 향해 다가갔고, 호 [오피스](../milky/Milky_Header.md#ophis) 호 위버멘쉬는 [연옥](./Messengers_Header.md#purgatorium)의 [날개](./Messengers_Header.md#wings)를 깨웠다.*
 * *누군가는... 잔을...*
 
-> **악마 사냥꾼:** *(잔을 깨뜨린다.)* "와, 저런 뱀 같은 놈들..."
+> **악마 사냥꾼:** *(잔을 들다가 사레들린다.)* "**케헥...** 와, 저런 뱀 같은 놈들..."
+
+> **거짓되고 기만적인 신들의 시대에 거하였던 자:** *(깨진 잔을 줍는다.)* "거 봐, 너는 너무 어려서 데스스토커 독 못 마신다니까?"
+
+> **악마 사냥꾼:** *(잔을 내리친다.)* "**그거 아니야!**"
 
 ---
 
@@ -1626,7 +1636,7 @@ Kawān, Text G:1-11
 * **[Mater Meilichia](../milky/Milky_Header.md)**
   - **마더 [밀키](../milky/Milky_Header.md)**
 * **[Zeus(Dios) Meilichios](../milky/Milky_Header.md)**
-* **[Ἀστραπή](../boss/Boss_Header.md)**
+* **[Ἀστραπή](../boss/Boss_Header.md#astrape)**
   - **호 [오피스](../milky/Milky_Header.md#ophis) 호 데우스**
 
 ```text
@@ -1797,7 +1807,7 @@ LA COMMEDIA DI DANTE ALIGHIERI Inf. I, 67-72
 * **1 JOHN 2:18**
   - [비극](#tragedy) -- *적그리스도*
 * **PSALMS 22:1, MATTHEW 27:46**
-  - [비극](#tragedy) -- "**어찌하여 [융합로](../milky/Milky_Header.md#fusion-core)의 주인을 버리셨습니까?**"
+  - [비극](#tragedy) -- "**어찌하여 냉각로의 주인을 버리셨습니까?**"
 * **OVID, Fasti III.429–430**
   - [비극](#tragedy) -- *'두 숲 사이(Inter duos lucos)'*, *'라스나(Rasna)'의 피난처*
 * **1 CORINTHIANS 10:13**
@@ -1805,7 +1815,7 @@ LA COMMEDIA DI DANTE ALIGHIERI Inf. I, 67-72
 * **MATTHEW 6:13, LUKE 11:4**
   - [비극](#tragedy) -- "**차라리 나는 시험에 빠지겠어!**"
 * **LEVITICUS 16:8, 1 ENOCH 10:4**
-  - [비극](#tragedy) -- *아자젤*, [라아자젤](../buddy/Buddy_Header.md#la'azazel)
+  - [비극](#tragedy) -- *아자젤*, [라아자젤](../buddy/Buddy_Header.md#laazazel)
 * **EXODUS 3:14**
   - [비극](#tragedy) -- "**스스로 존재하는 자**"
 * **GENESIS 3:19**

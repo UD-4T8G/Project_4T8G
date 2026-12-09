@@ -117,8 +117,8 @@ Meilichioi(중성)
   - 호 [오피스](./Milky_Header.md#ophis) 호 멀티모달리즘
 * **Tritheism (삼신론)**  
 **Subordinationism (종속론)**
-  - 밀키 -- [융합로](./Milky_Header.md#fusion-core)의 주인
-  - [오피스](./Milky_Header.md#ophis) -- [융합로](./Milky_Header.md#fusion-core)의 소환수
+  - 밀키 -- 냉각로의 주인
+  - [오피스](./Milky_Header.md#ophis) -- 냉각로의 소환수
 * **Partialism (부분론)**
   - [홀스터](./Milky_Header.md#holster)
   - [멀티폴](./Milky_Header.md#multipole)

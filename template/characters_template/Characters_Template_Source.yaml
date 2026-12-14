@@ -1,5 +1,3 @@
----
-
 magic: "UDOC/1"
 
 caster_key: characters_template
@@ -221,5 +219,3 @@ sequences:
         windup: 500
         recovery: 400
         repeat: 100
-
----

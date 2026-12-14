@@ -1,6 +1,6 @@
 ---
 
-name: [포춘, 스피릿]
+name: [fortune, spirit]
 alias: [포르투나, 아가토스 다이몬]
 position: 사자들
 department: 지옥
@@ -20,8 +20,8 @@ age_group: 중년기
 
 ### fortune
 
-* **미스포춘의 본체**
-  - 스피릿을 조종한다.
+* **Misfortune의 본체**
+  - spirit을 조종한다.
   - 코르누코피아를 사용한다.
 
 ---
@@ -30,7 +30,7 @@ age_group: 중년기
 
 * **사자들의 날개**
   - 날개 능력을 제어한다.
-* **미스포춘의 다리**
+* **Misfortune의 다리**
   - 독니에서 날개 에너지를 발사한다.
 
 ---
@@ -48,5 +48,5 @@ age_group: 중년기
 ### rota-fortunae
 
 * **운명의 수레바퀴**
-  - 미스포춘을 강화시킨다.
-  - 미스포춘을 약화시킨다.
+  - Misfortune을 강화시킨다.
+  - Misfortune을 약화시킨다.

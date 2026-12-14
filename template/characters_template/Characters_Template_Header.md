@@ -1,41 +1,21 @@
 ---
 
-name: null
-alias: null
-position: null
-department: null
-gender: null
-age_group: null
+name: []
+alias: []
+class: []
+gender: []
+position: []
+organization: []
 
 ---
+
+## include
 
 * [`Main`](./Characters_Template_Main.md)
-* [`Source`](./Characters_Template_Source.md)
+* [`Source`](./Characters_Template_Source.yaml)
 
 ---
 
-## actions
+## import
 
----
-
-### action1
-
-{% actions key="action1" /%}
-
-* **null**
-  - null
-    + null
-
----
-
-## sequences
-
----
-
-### sequence1
-
-{% sequences key="sequence1" /%}
-
-* **null**
-  - null
-    + null
+* [`Characters_Template`](./Characters_Template_Header.md)

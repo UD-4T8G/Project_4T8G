@@ -2,9 +2,9 @@
 
 * *Milky는 소매를 걷어올린 청색 십자가의 백색 경갑, 청색 벨트의 흑색 반바지, 청색 끈의 흑색 부츠를 착용하고 있다.*
   - *그녀는 흑발 벽안의 10대 그리스 소녀처럼 생겼지만, 은색 [융합로](./Milky_Header.md#fusion-core)에서 출력하는 추상적인 개념일 뿐이기 때문에, 관절이 뱀처럼 기괴하게 가동되기도 한다.*
-  - *Docetism Milky(Low)는 순수하고 가벼운 성격으로 애교가 많고 타인에게 기대는 것을 좋아한다.*
-  - *Docetism Milky(Medium)는 불순하고 무거운 성격으로 호전적이고 냉소적이다.*
-  - *Docetism Milky(High)는 거세된 성격으로 규율과 전술에 집착하며 폭주한다.*
+  - *Trinity Milky(Low)는 순수하고 가벼운 성격으로 애교가 많고 타인에게 기대는 것을 좋아한다.*
+  - *Trinity Milky(Medium)는 불순하고 무거운 성격으로 호전적이고 냉소적이다.*
+  - *Trinity Milky(High)는 거세된 성격으로 규율과 전술에 집착하며 폭주한다.*
 * *ophis는 백색 수염을 기른 벽안의 백색 뱀으로, 독니에 모든 것을 냉동시키는 Docetism을 품고 있다.*
 * *[멀티폴](./Milky_Header.md#multipole)은 입에서 포신 또는 날붙이를 꺼내고, 단면에서 무기 손잡이를 꺼내서 사용하는 Docetism 냉동 병기이다.*
   - *그를 참수한 뒤 머리를 [멀티폴](./Milky_Header.md#multipole)로 사용하고 몸통을 [홀스터](./Milky_Header.md#holster)로 사용할 수 있다.*
@@ -19,7 +19,7 @@
 
 ### lines
 
-> **Docetism Milky(Low):** "우리는 [연옥](../messengers/Messengers_Header.md#purgatorium)의 [사자들](../messengers/Messengers_Header.md)이다!"
+> **Trinity Milky(Low):** "우리는 [연옥](../messengers/Messengers_Header.md#purgatorium)의 [사자들](../messengers/Messengers_Header.md)이다!"
 >
 >*(머쓱한다.)* "아, 이게 먼저 아니야?"
 >
@@ -27,15 +27,15 @@
 
 ---
 
-> Docetism Milky (Medium): *([멀티폴](./Milky_Header.md#multipole)을 꺼낸다.)* "너는 그것도 못해? 내가 해볼 테니까 비켜 봐, 세 번이면 충분해!"
+> Trinity Milky (Medium): *([멀티폴](./Milky_Header.md#multipole)을 꺼낸다.)* "너는 그것도 못해? 내가 해볼 테니까 비켜 봐, 세 번이면 충분해!"
 
 ---
 
-> Docetism Milky (High): *(끝없는 공세 가운데 홀로 선다.)* "**나는... 이럴 수는... 죽어... 안 돼...**"
+> Trinity Milky (High): *(끝없는 공세 가운데 홀로 선다.)* "**나는... 이럴 수는... 죽어... 안 돼...**"
 
 ---
 
-> Docetism Milky (Low): *(등을 돌린다.)* "저리 가, 혼자 있고 싶어..."
+> Trinity Milky (Low): *(등을 돌린다.)* "저리 가, 혼자 있고 싶어..."
 >
 > *(울먹인다.)* '제발, 기댈 곳이 필요해...'
 
@@ -55,8 +55,8 @@
 >
 > *(Milky를 압박한다.)* '하루빨리 기댈 곳을 찾아야 할 거야. **나처럼 되기 싫으면!**'
 
-* *Docetism Milky(Medium)는 호기심이 많았기 때문에, 자신의 목을 꺾어서 ophis들에게 던져 줬다.*
-* *Docetism Milky(Medium)의 머리는 정상적인 [멀티폴](./Milky_Header.md#multipole)로 작동했으며, ophis에게는 Docetism도 발생하지 않았다.*
+* *Trinity Milky(Medium)는 호기심이 많았기 때문에, 자신의 목을 꺾어서 ophis들에게 던져 줬다.*
+* *Trinity Milky(Medium)의 머리는 정상적인 [멀티폴](./Milky_Header.md#multipole)로 작동했으며, ophis에게는 Docetism도 발생하지 않았다.*
 * *하지만 [날개](../messengers/Messengers_Header.md#wings) 에너지 효율은 전보다 낮아졌고 [융합로](./Milky_Header.md#fusion-core) 손상 속도 또한 전보다 빨라졌다.*
 * *또한 ophis는 무수히 많고 Milky는 단 하나뿐이었으며, ophis는 부속지가 없고 Milky는 부속지가 많았다.*
 * *그래도 뱀 여러 마리가 적그리스도처럼 소녀의 머리를 들고 다니는 모습으로 [Buddy](../buddy/Buddy_Header.md)를 놀라게 하며 즐거워하곤 했다.*

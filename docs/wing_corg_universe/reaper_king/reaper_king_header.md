@@ -9,8 +9,8 @@ age_group: 노년기
 
 ---
 
-* [`Main`](./Reaper_King_Main.md)
-* [`Source`](./Reaper_King_Source.md)
+* [`main`](./Reaper_King_main.md)
+* [`source`](./Reaper_King_source.yaml)
 
 ---
 

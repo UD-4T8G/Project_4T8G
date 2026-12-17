@@ -9,8 +9,8 @@ Age Group: [ 소년기, 소녀기 ]
 
 ---
 
-* [`Main`](./Pan_Corgi_Main.md)
-* [`Source`](./Pan_Corgi_Source.md)
+* [`main`](./Pan_Corgi_main.md)
+* [`source`](./Pan_Corgi_source.yaml)
 
 ---
 

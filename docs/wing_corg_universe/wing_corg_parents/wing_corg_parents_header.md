@@ -9,8 +9,8 @@ age_group: 노년기
 
 ---
 
-* [`Main`](./Wing_Corg_Parents_Main.md)
-* [`Source`](./Wing_Corg_Parents_Source.md)
+* [`main`](./Wing_Corg_Parents_main.md)
+* [`source`](./Wing_Corg_Parents_source.yaml)
 
 ---
 

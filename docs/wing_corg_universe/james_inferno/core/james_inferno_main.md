@@ -1,10 +1,10 @@
-# James Inferno Main
+# James Inferno main
 
 ---
 
 ## non-canon
 
-* *슴가는 태어날 때부터 이름이 천박했으며, [개명 금지법](../wing_corg_universe/wing_corg_universe_Header.md#rename-ban)의 제비뽑기에서도 천박한 이름만 나왔다.*
+* *슴가는 태어날 때부터 이름이 천박했으며, [개명 금지법](../wing_corg_universe/wing_corg_universe_header.md#rename-ban)의 제비뽑기에서도 천박한 이름만 나왔다.*
   - *그녀는 홧김에 성전환 수술을 강행한 뒤, 제비뽑기에서 제임스 인페르노를 뽑아 개명했다.*
 
 ---
@@ -29,4 +29,4 @@
   - 제임스 인페르노 기획 과정에서 장기적으로 출연했음에도 불구하고 캐릭터성이 낮았다.
   - 2026년에는 두 캐릭터를 합치는 방향으로 구현되었다.
   - *슴가* 설정은 부조리극을 확장하는 방향으로 구상되었다.
-  - *애미* 설정은 [욕쟁이 할머니](../cursing_grandma/Cursing_Grandma_Header.md)에게 당하는 방향으로 구상되었다.
+  - *애미* 설정은 [욕쟁이 할머니](../cursing_grandma/cursing_grandma_header.md)에게 당하는 방향으로 구상되었다.

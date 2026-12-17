@@ -9,8 +9,8 @@ age_group: 소년기
 
 ---
 
-* [`Main`](./Planaria_Main.md)
-* [`Source`](./Planaria_Source.md)
+* [`main`](./Planaria_main.md)
+* [`source`](./Planaria_source.yaml)
 
 ---
 

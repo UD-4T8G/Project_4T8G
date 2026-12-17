@@ -1,13 +1,23 @@
 ---
 
-name: 욕쟁이 할머니
-alias: KNJ-BDHWBDEM급 README
-position: [조리기능장, 제4T8G차 세계 대전 종전의 영웅, 올림픽 통산 4T8G개 대회 연속 전관왕 및 누적 4T8G관왕 금메달리스트]
-department: 욕쟁이 할머니 음식점
-gender: 여성
-age_group: 노년기
+name: cursing_grandma
+alias: [ "README of the KNJ-BDHWBDEM Class" ]
+class: elderly
+gender: female
+position: [ "Master Craftsman Cook", "Hero of the End of World War 4T8G", "4T8G-time Olympic champion, sweeping all events across 4T8G consecutive Olympic Games" ]
+organization: [ "Cursing Grandma's Restaurant" ]
 
 ---
 
-* [`Main`](./Cursing_Grandma_Main.md)
-* [`Source`](./Cursing_Grandma_Source.md)
+## include
+
+* [`main`](./cursing_grandma_main.md)
+* [`source`](./cursing_grandma_source.yaml)
+* [`README`](../../../../README.md)
+
+---
+
+## import
+
+* [`wing_corgi`](../../wing_corgi/core/wing_corgi_header.md)
+* [`sweetheart`](../../james_inferno/core/james_inferno_header.md)

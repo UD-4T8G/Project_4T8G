@@ -9,8 +9,8 @@ age_group: 중년기
 
 ---
 
-* [`Main`](./Product_Reporter_Main.md)
-* [`Source`](./Product_Reporter_Source.md)
+* [`main`](./Product_Reporter_main.md)
+* [`source`](./Product_Reporter_source.yaml)
 
 ---
 

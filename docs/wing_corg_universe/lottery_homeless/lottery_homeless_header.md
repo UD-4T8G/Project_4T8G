@@ -9,8 +9,8 @@ age_group: 청년기
 
 ---
 
-* [`Main`](./Lottery_Homeless_Main.md)
-* [`Source`](./Lottery_Homeless_Source.md)
+* [`main`](./Lottery_Homeless_main.md)
+* [`source`](./Lottery_Homeless_source.yaml)
 
 ---
 

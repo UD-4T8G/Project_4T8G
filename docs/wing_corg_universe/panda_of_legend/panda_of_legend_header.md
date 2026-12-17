@@ -9,8 +9,8 @@ age_group: 노년기
 
 ---
 
-* [`Main`](./Panda_of_Legend_Main.md)
-* [`Source`](./Panda_of_Legend_Source.md)
+* [`main`](./Panda_of_Legend_main.md)
+* [`source`](./Panda_of_Legend_source.yaml)
 
 ---
 

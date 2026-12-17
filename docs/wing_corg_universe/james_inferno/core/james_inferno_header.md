@@ -9,8 +9,8 @@ age_group: 중년기
 
 ---
 
-* [`Main`](./James_Inferno_Main.md)
-* [`Source`](./James_Inferno_Source.md)
+* [`main`](./James_Inferno_main.md)
+* [`source`](./James_Inferno_source.yaml)
 
 ---
 

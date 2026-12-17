@@ -9,8 +9,8 @@ age_group: 중년기
 
 ---
 
-* [`Main`](./Pan_Assist_Main.md)
-* [`Source`](./Pan_Assist_Source.md)
+* [`main`](./Pan_Assist_main.md)
+* [`source`](./Pan_Assist_source.yaml)
 
 ---
 

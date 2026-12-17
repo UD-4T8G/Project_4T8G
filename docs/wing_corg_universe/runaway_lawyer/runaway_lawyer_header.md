@@ -9,8 +9,8 @@ age_group: 중년기
 
 ---
 
-* [`Main`](./Runaway_Lawyer_Main.md)
-* [`Source`](./Runaway_Lawyer_Source.md)
+* [`main`](./Runaway_Lawyer_main.md)
+* [`source`](./Runaway_Lawyer_source.yaml)
 
 ---
 

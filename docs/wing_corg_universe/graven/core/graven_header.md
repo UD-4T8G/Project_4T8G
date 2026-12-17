@@ -9,8 +9,8 @@ age_group: 중년기
 
 ---
 
-* [`Main`](./Graven_Main.md)
-* [`Source`](./Graven_Source.md)
+* [`main`](./Graven_main.md)
+* [`source`](./Graven_source.yaml)
 
 ---
 

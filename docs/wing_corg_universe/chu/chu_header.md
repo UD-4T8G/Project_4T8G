@@ -9,8 +9,8 @@ age_group: 중년기
 
 ---
 
-* [`Main`](./Chu_Main.md)
-* [`Source`](./Chu_Source.md)
+* [`main`](./Chu_main.md)
+* [`source`](./Chu_source.yaml)
 
 ---
 

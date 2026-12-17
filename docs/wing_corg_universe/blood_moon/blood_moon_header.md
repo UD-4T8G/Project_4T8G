@@ -9,8 +9,8 @@ age_group: 달의 나이
 
 ---
 
-* [`Main`](./Blood_Moon_Main.md)
-* [`Source`](./Blood_Moon_Source.md)
+* [`main`](./Blood_Moon_main.md)
+* [`source`](./Blood_Moon_source.yaml)
 
 ---
 

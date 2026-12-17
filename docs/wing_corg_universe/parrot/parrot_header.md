@@ -9,8 +9,8 @@ age_group: 중년기
 
 ---
 
-* [`Main`](./Parrot_Main.md)
-* [`Source`](./Parrot_Source.md)
+* [`main`](./Parrot_main.md)
+* [`source`](./Parrot_source.yaml)
 
 ---
 

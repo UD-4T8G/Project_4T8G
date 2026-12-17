@@ -9,8 +9,8 @@ age_group: 노년기
 
 ---
 
-* [`Main`](./Pan_Teach_Main.md)
-* [`Source`](./Pan_Teach_Source.md)
+* [`main`](./Pan_Teach_main.md)
+* [`source`](./Pan_Teach_source.yaml)
 
 ---
 

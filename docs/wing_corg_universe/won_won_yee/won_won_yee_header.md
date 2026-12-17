@@ -9,8 +9,8 @@ age_group: 소년기
 
 ---
 
-* [`Main`](./Won_Won_Yee_Main.md)
-* [`Source`](./Won_Won_Yee_Source.md)
+* [`main`](./Won_Won_Yee_main.md)
+* [`source`](./Won_Won_Yee_source.yaml)
 
 ---
 

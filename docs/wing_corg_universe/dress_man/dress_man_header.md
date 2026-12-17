@@ -9,8 +9,8 @@ age_group: 중년기
 
 ---
 
-* [`Main`](./Dress_Man_Main.md)
-* [`Source`](./Dress_Man_Source.md)
+* [`main`](./Dress_Man_main.md)
+* [`source`](./Dress_Man_source.yaml)
 
 ---
 

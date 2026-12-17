@@ -9,8 +9,8 @@ age_group: 중년기
 
 ---
 
-* [`Main`](./Pan_Tao_Main.md)
-* [`Source`](./Pan_Tao_Source.md)
+* [`main`](./Pan_Tao_main.md)
+* [`source`](./Pan_Tao_source.yaml)
 
 ---
 

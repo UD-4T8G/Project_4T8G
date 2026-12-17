@@ -9,8 +9,8 @@ age_group: 소녀기
 
 ---
 
-* [`Main`](./Shibal_Main.md)
-* [`Source`](./Shibal_Source.md)
+* [`main`](./Shibal_main.md)
+* [`source`](./Shibal_source.yaml)
 
 ---
 

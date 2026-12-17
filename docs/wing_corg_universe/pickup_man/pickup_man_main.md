@@ -1,6 +1,6 @@
 ## non-canon
 
-* *습득맨은 다른 차원에서 [윙콕 유니버스](../wing_corg_universe/wing_corg_universe_Header.md)를 침략한 특수부대이다.*
+* *습득맨은 다른 차원에서 [윙콕 유니버스](../wing_corg_universe/wing_corg_universe_header.md)를 침략한 특수부대이다.*
   - *등장할 때마다 습득한 능력을 망각하는 바람에 깡패들에게 처맞는다.*
 * *습득맨의 대표적인 슬로건은 다음과 같다.*
   - *"폭행을... 습득했다..."는 깡패들에게 맞으며 습득한 전투 능력이다.*
@@ -24,4 +24,4 @@
 
 ## concept
 
-* 습득맨 기획 초기에는 [판스 금서](../pan_teach/Pan_Teach_Header.md#forbidden-book-of-Pan-Teach)에 실린 빛의 힘으로 무력화했다.
+* 습득맨 기획 초기에는 [판스 금서](../pan_teach/Pan_Teach_header.md#forbidden-book-of-Pan-Teach)에 실린 빛의 힘으로 무력화했다.

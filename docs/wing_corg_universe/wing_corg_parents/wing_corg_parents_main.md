@@ -1,8 +1,8 @@
 ## non-canon
 
-* *윙콕 부모는 [윙코기](../wing_corgi/Wing_Corgi_Header.md)의 부모이다.*
-  - *그들은 [윙코기](../wing_corgi/Wing_Corgi_Header.md)를 방치했으나, 윙코기는 신경 쓰지 않았다.*
-  - *그들은 [윙코기](../wing_corgi/Wing_Corgi_Header.md)를 싫어하지만, 용돈을 받고 나면 좋아한다.*
+* *윙콕 부모는 [윙코기](../wing_corgi/Wing_Corgi_header.md)의 부모이다.*
+  - *그들은 [윙코기](../wing_corgi/Wing_Corgi_header.md)를 방치했으나, 윙코기는 신경 쓰지 않았다.*
+  - *그들은 [윙코기](../wing_corgi/Wing_Corgi_header.md)를 싫어하지만, 용돈을 받고 나면 좋아한다.*
   - *그들은 용돈으로 뒷세계 푸드 트럭에서 마약 핫도그를 구매하곤 한다.*
   - *그들은 약물에 능하지만, 게을러서 소다를 코로 복용하는 실수를 저지르곤 한다.*
   - *그들은 어느 날, 소다를 제때 섭취하지 않아서 코가 돔 경기장만큼 커진 적이 있다.*

@@ -9,8 +9,8 @@ age_group: 중년기
 
 ---
 
-* [`Main`](./Butcher_Main.md)
-* [`Source`](./Butcher_Source.md)
+* [`main`](./Butcher_main.md)
+* [`source`](./Butcher_source.yaml)
 
 ---
 

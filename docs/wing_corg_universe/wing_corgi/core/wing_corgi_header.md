@@ -9,8 +9,8 @@ age_group: 중년기
 
 ---
 
-* [`Main`](./Wing_Corgi_Main.md)
-* [`Source`](./Wing_Corgi_Source.md)
+* [`main`](./Wing_Corgi_main.md)
+* [`source`](./Wing_Corgi_source.yaml)
 
 ---
 

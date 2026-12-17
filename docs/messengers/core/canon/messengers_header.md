@@ -4,7 +4,7 @@
 ## include
 
 * [`main`](./messengers_main.md)
-* [`source`](./messengers_source.md)
+* [`source`](./messengers_source.yaml)
 
 ---
 

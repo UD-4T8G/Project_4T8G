@@ -1,13 +1,17 @@
-> *상상이 현실이 되는 곳!*
+---
+---
 
-> *꿈과 희망의 세상!*
+## prequel
 
-> *좋거나 나쁘거나!*
+> *만악의 근원*
 
 ---
 
-* [`Main`](./Wing_Corg_Universe_Main.md)
-* [`Source`](./Wing_Corg_Universe_Source.md)
+### wtf
+
+> **[욕쟁이 할머니](../cursing_grandma/cursing_grandma_header.md):** "그게 뭔디여?"
+
+> **[빨랫방망이 할아버지](../batlet_grandpa/batlet_grandpa_header.md):** "[엮은이](../batlet_grandpa/batlet_grandpa_header.md#editor)잖어."
 
 ---
 
@@ -102,5 +106,11 @@
   - 시바가 해맑은 스텝으로 마차를 끈다.
   - 플라나리아가 지옥의 조교 스텝으로 마차를 끈다.
   - 원원이가 두더지 뿅으로 마차 주변을 공격한다.
-  - 마차 위에서 북극이가 무자비한 박치기로 돌격한다.
+  - 마차 위에서 arcticy가 무자비한 박치기로 돌격한다.
   - 윙 레이븐이 마차 주변을 공전하며 포격한다.
+
+---
+
+## concept
+
+* 윙콕 유니버스 기획 초기에는 *윙콕 시네마틱 유니버스*였으나, 이게 어딜 봐서 영화인가 싶다.

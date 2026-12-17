@@ -9,8 +9,8 @@ age_group: 청년기
 
 ---
 
-* [`Main`](./Pickup_Man_Main.md)
-* [`Source`](./Pickup_Man_Source.md)
+* [`main`](./Pickup_Man_main.md)
+* [`source`](./Pickup_Man_source.yaml)
 
 ---
 
